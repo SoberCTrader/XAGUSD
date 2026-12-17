@@ -1,5 +1,5 @@
 {
- "run": "2026-12-04 07:26:48 UTC",
+ "run": "2026-12-17 10:12:45 UTC",
  "tool": "phase2_digest.py",
  "python": "3.12.14",
  "instrument": "XAGUSD",
@@ -88,6 +88,26 @@
    "tick_size": 100
   },
   {
+   "name": "CCMonthCapture XAGUSD t750 20210101-20261216.csv",
+   "bytes": 7315756,
+   "md5": "1354054dd89f9f6193c05158b61b8f26",
+   "rows": 141774,
+   "kind": "bar",
+   "first": "2021-01-03 23:02:27",
+   "last": "2026-12-16 23:58:13",
+   "tf": "t750",
+   "claimed": "2021-2026 dates:2021-01-01,2026-12-16",
+   "actual": "2021-01-03 23:02:27 .. 2026-12-16 23:58:13",
+   "symbol": "XAGUSD-consistent",
+   "symbol_note": "median 38.22450 in [17.57200..121.57800]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 750
+  },
+  {
    "name": "CCMonthCapture XAGUSD t750 20261125-20261203.csv",
    "bytes": 76185,
    "md5": "97536a7f8ae5e80ceecb86b6c664afe5",
@@ -147,12 +167,12 @@
    "conflicts": 0
   },
   "t750": {
-   "rows": 1477,
-   "first": "2026-11-25 00:05:12",
-   "last": "2026-12-03 23:45:01",
-   "active_days": 8,
-   "agree": 0,
-   "overlap": 0,
+   "rows": 141774,
+   "first": "2021-01-03 23:02:27",
+   "last": "2026-12-16 23:58:13",
+   "active_days": 1835,
+   "agree": 1477,
+   "overlap": 1477,
    "conflicts": 0
   }
  },
@@ -6162,11 +6182,2595 @@
    "tf": "t100"
   },
   {
+   "from": "2021-01-08 21:51:31",
+   "to": "2021-01-10 23:10:13",
+   "hours": 49.31,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-01-15 21:14:24",
+   "to": "2021-01-17 23:07:07",
+   "hours": 49.88,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-01-18 17:52:32",
+   "to": "2021-01-18 23:55:24",
+   "hours": 6.05,
+   "class": "holiday",
+   "note": "MLK Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-01-22 21:00:09",
+   "to": "2021-01-24 23:13:39",
+   "hours": 50.23,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-01-29 21:16:16",
+   "to": "2021-01-31 23:00:08",
+   "hours": 49.73,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-02-05 20:56:38",
+   "to": "2021-02-07 23:02:00",
+   "hours": 50.09,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-02-12 21:18:06",
+   "to": "2021-02-14 23:19:11",
+   "hours": 50.02,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-02-19 21:14:05",
+   "to": "2021-02-21 23:05:45",
+   "hours": 49.86,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-02-26 21:10:44",
+   "to": "2021-02-28 23:02:25",
+   "hours": 49.86,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-03-05 21:44:56",
+   "to": "2021-03-07 23:09:54",
+   "hours": 49.42,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-03-12 21:38:46",
+   "to": "2021-03-14 23:29:58",
+   "hours": 49.85,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 48h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-03-19 20:37:52",
+   "to": "2021-03-21 22:16:36",
+   "hours": 49.65,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-03-26 20:15:07",
+   "to": "2021-03-28 22:31:19",
+   "hours": 50.27,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-04-01 19:07:57",
+   "to": "2021-04-04 22:04:19",
+   "hours": 74.94,
+   "class": "weekend",
+   "note": "74.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-04-09 20:09:37",
+   "to": "2021-04-11 23:00:00",
+   "hours": 50.84,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-04-16 20:03:16",
+   "to": "2021-04-18 22:21:56",
+   "hours": 50.31,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-04-23 19:58:13",
+   "to": "2021-04-25 22:40:15",
+   "hours": 50.7,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-04-30 19:51:02",
+   "to": "2021-05-02 22:17:12",
+   "hours": 50.44,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-05-07 19:46:03",
+   "to": "2021-05-09 22:00:47",
+   "hours": 50.25,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-05-14 20:06:27",
+   "to": "2021-05-16 22:50:04",
+   "hours": 50.73,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-05-21 19:52:18",
+   "to": "2021-05-23 22:12:09",
+   "hours": 50.33,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-05-28 20:00:10",
+   "to": "2021-05-30 23:09:32",
+   "hours": 51.16,
+   "class": "weekend",
+   "note": "51.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-06-04 18:12:02",
+   "to": "2021-06-06 22:00:24",
+   "hours": 51.81,
+   "class": "weekend",
+   "note": "51.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-06-11 19:51:52",
+   "to": "2021-06-13 22:13:40",
+   "hours": 50.36,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-06-18 20:25:32",
+   "to": "2021-06-20 22:07:37",
+   "hours": 49.7,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-06-25 19:54:32",
+   "to": "2021-06-27 23:23:10",
+   "hours": 51.48,
+   "class": "weekend",
+   "note": "51.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-07-02 19:54:29",
+   "to": "2021-07-04 22:38:58",
+   "hours": 50.74,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-07-05 15:49:25",
+   "to": "2021-07-05 22:21:35",
+   "hours": 6.54,
+   "class": "holiday",
+   "note": "Independence Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-07-09 19:50:00",
+   "to": "2021-07-11 22:44:01",
+   "hours": 50.9,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-07-16 20:40:15",
+   "to": "2021-07-18 23:00:08",
+   "hours": 50.33,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-07-23 20:55:02",
+   "to": "2021-07-26 00:18:10",
+   "hours": 51.39,
+   "class": "weekend",
+   "note": "51.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-07-30 19:56:43",
+   "to": "2021-08-01 22:14:08",
+   "hours": 50.29,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-08-06 20:35:12",
+   "to": "2021-08-08 22:19:45",
+   "hours": 49.74,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-08-13 20:00:00",
+   "to": "2021-08-15 22:59:05",
+   "hours": 50.98,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-08-20 20:24:39",
+   "to": "2021-08-22 23:03:53",
+   "hours": 50.65,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-08-27 19:14:10",
+   "to": "2021-08-29 22:04:33",
+   "hours": 50.84,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-09-03 19:36:32",
+   "to": "2021-09-05 22:10:52",
+   "hours": 50.57,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-09-06 15:08:37",
+   "to": "2021-09-06 22:05:37",
+   "hours": 6.95,
+   "class": "holiday",
+   "note": "Labor Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-09-10 20:36:04",
+   "to": "2021-09-12 23:33:49",
+   "hours": 50.96,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-09-17 19:48:05",
+   "to": "2021-09-19 22:05:58",
+   "hours": 50.3,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-09-24 19:06:27",
+   "to": "2021-09-26 22:05:48",
+   "hours": 50.99,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-10-01 19:28:45",
+   "to": "2021-10-03 22:29:35",
+   "hours": 51.01,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-10-08 19:56:13",
+   "to": "2021-10-10 22:26:22",
+   "hours": 50.5,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-10-15 19:21:34",
+   "to": "2021-10-17 22:26:22",
+   "hours": 51.08,
+   "class": "weekend",
+   "note": "51.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-10-22 19:42:33",
+   "to": "2021-10-24 22:35:52",
+   "hours": 50.89,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-10-29 20:49:32",
+   "to": "2021-10-31 23:51:07",
+   "hours": 51.03,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-11-05 19:55:17",
+   "to": "2021-11-07 23:39:47",
+   "hours": 51.74,
+   "class": "weekend",
+   "note": "51.7h (DST-adjusted expected 50h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-11-12 20:18:18",
+   "to": "2021-11-14 23:01:49",
+   "hours": 50.73,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-11-19 21:51:17",
+   "to": "2021-11-21 23:27:11",
+   "hours": 49.6,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-11-25 17:54:02",
+   "to": "2021-11-26 00:00:22",
+   "hours": 6.11,
+   "class": "holiday",
+   "note": "Thanksgiving",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-11-26 18:14:09",
+   "to": "2021-11-28 23:03:00",
+   "hours": 52.81,
+   "class": "weekend",
+   "note": "52.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-12-03 20:53:38",
+   "to": "2021-12-05 23:05:50",
+   "hours": 50.2,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-12-10 21:32:44",
+   "to": "2021-12-13 00:11:33",
+   "hours": 50.65,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-12-17 20:51:03",
+   "to": "2021-12-19 23:06:39",
+   "hours": 50.26,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-12-23 19:41:02",
+   "to": "2021-12-26 23:04:31",
+   "hours": 75.39,
+   "class": "weekend",
+   "note": "75.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2021-12-31 18:28:57",
+   "to": "2022-01-02 23:01:13",
+   "hours": 52.54,
+   "class": "weekend",
+   "note": "52.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-01-07 21:00:16",
+   "to": "2022-01-09 23:30:02",
+   "hours": 50.5,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-01-14 21:44:01",
+   "to": "2022-01-16 23:51:07",
+   "hours": 50.12,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-01-17 17:26:04",
+   "to": "2022-01-17 23:59:53",
+   "hours": 6.56,
+   "class": "holiday",
+   "note": "MLK Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-01-21 21:40:12",
+   "to": "2022-01-23 23:29:46",
+   "hours": 49.83,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-01-28 20:49:00",
+   "to": "2022-01-30 23:00:11",
+   "hours": 50.19,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-02-04 20:50:11",
+   "to": "2022-02-06 23:07:31",
+   "hours": 50.29,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-02-11 21:06:30",
+   "to": "2022-02-13 23:01:49",
+   "hours": 49.92,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-02-18 20:55:21",
+   "to": "2022-02-20 23:02:40",
+   "hours": 50.12,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-02-25 21:29:59",
+   "to": "2022-02-27 23:07:14",
+   "hours": 49.62,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-03-04 21:23:12",
+   "to": "2022-03-06 23:08:09",
+   "hours": 49.75,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-03-11 20:53:01",
+   "to": "2022-03-13 22:04:06",
+   "hours": 49.18,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 48h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-03-18 19:53:31",
+   "to": "2022-03-20 22:05:27",
+   "hours": 50.2,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-03-25 20:50:48",
+   "to": "2022-03-27 22:25:01",
+   "hours": 49.57,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-04-01 19:36:30",
+   "to": "2022-04-03 22:04:02",
+   "hours": 50.46,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-04-08 19:58:46",
+   "to": "2022-04-10 22:20:30",
+   "hours": 50.36,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-04-14 20:29:46",
+   "to": "2022-04-17 22:07:59",
+   "hours": 73.64,
+   "class": "weekend",
+   "note": "73.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-04-22 20:11:49",
+   "to": "2022-04-24 22:21:27",
+   "hours": 50.16,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-04-29 20:18:14",
+   "to": "2022-05-01 22:12:03",
+   "hours": 49.9,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-05-06 19:56:45",
+   "to": "2022-05-08 22:02:15",
+   "hours": 50.09,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-05-13 19:36:04",
+   "to": "2022-05-15 22:13:51",
+   "hours": 50.63,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-05-20 20:52:21",
+   "to": "2022-05-22 22:26:35",
+   "hours": 49.57,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-05-27 20:02:20",
+   "to": "2022-05-29 23:33:59",
+   "hours": 51.53,
+   "class": "weekend",
+   "note": "51.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-06-03 19:33:25",
+   "to": "2022-06-05 22:16:23",
+   "hours": 50.72,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-06-10 19:31:07",
+   "to": "2022-06-12 22:00:02",
+   "hours": 50.48,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-06-17 20:33:21",
+   "to": "2022-06-19 22:45:47",
+   "hours": 50.21,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-06-24 19:22:14",
+   "to": "2022-06-26 22:04:35",
+   "hours": 50.71,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-07-01 19:47:20",
+   "to": "2022-07-03 22:06:20",
+   "hours": 50.32,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-07-08 19:59:34",
+   "to": "2022-07-10 22:27:59",
+   "hours": 50.47,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-07-15 19:37:18",
+   "to": "2022-07-17 22:09:18",
+   "hours": 50.53,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-07-22 19:39:51",
+   "to": "2022-07-24 22:00:49",
+   "hours": 50.35,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-07-29 20:50:04",
+   "to": "2022-07-31 22:46:20",
+   "hours": 49.94,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-08-05 19:40:00",
+   "to": "2022-08-07 22:02:07",
+   "hours": 50.37,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-08-12 19:59:24",
+   "to": "2022-08-14 22:55:14",
+   "hours": 50.93,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-08-19 19:43:24",
+   "to": "2022-08-21 22:19:08",
+   "hours": 50.6,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-08-26 19:50:50",
+   "to": "2022-08-28 22:16:10",
+   "hours": 50.42,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-09-02 19:45:54",
+   "to": "2022-09-04 22:01:10",
+   "hours": 50.25,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-09-09 20:48:56",
+   "to": "2022-09-11 23:00:01",
+   "hours": 50.18,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-09-16 20:09:52",
+   "to": "2022-09-18 22:40:06",
+   "hours": 50.5,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-09-23 20:45:08",
+   "to": "2022-09-25 22:30:41",
+   "hours": 49.76,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-09-30 20:42:15",
+   "to": "2022-10-02 22:42:50",
+   "hours": 50.01,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-10-07 20:12:33",
+   "to": "2022-10-09 22:13:55",
+   "hours": 50.02,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-10-14 19:50:24",
+   "to": "2022-10-16 22:30:53",
+   "hours": 50.67,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-10-21 20:54:40",
+   "to": "2022-10-23 22:15:04",
+   "hours": 49.34,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-10-28 20:14:16",
+   "to": "2022-10-30 23:00:45",
+   "hours": 50.77,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-11-04 19:56:22",
+   "to": "2022-11-06 23:03:42",
+   "hours": 51.12,
+   "class": "weekend",
+   "note": "51.1h (DST-adjusted expected 50h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-11-11 20:42:22",
+   "to": "2022-11-13 23:00:08",
+   "hours": 50.3,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-11-18 20:36:44",
+   "to": "2022-11-20 23:02:13",
+   "hours": 50.42,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-11-24 18:03:41",
+   "to": "2022-11-25 00:15:28",
+   "hours": 6.2,
+   "class": "holiday",
+   "note": "Thanksgiving",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-11-25 17:27:04",
+   "to": "2022-11-27 23:31:19",
+   "hours": 54.07,
+   "class": "weekend",
+   "note": "54.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-12-02 20:39:50",
+   "to": "2022-12-04 23:03:15",
+   "hours": 50.39,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-12-09 20:31:30",
+   "to": "2022-12-11 23:01:05",
+   "hours": 50.49,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-12-16 20:42:29",
+   "to": "2022-12-18 23:03:25",
+   "hours": 50.35,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-12-23 21:53:05",
+   "to": "2022-12-27 00:15:07",
+   "hours": 74.37,
+   "class": "holiday",
+   "note": "Christmas",
+   "tf": "t750"
+  },
+  {
+   "from": "2022-12-30 21:16:12",
+   "to": "2023-01-02 23:24:07",
+   "hours": 74.13,
+   "class": "weekend",
+   "note": "74.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-01-06 20:49:22",
+   "to": "2023-01-08 23:18:17",
+   "hours": 50.48,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-01-13 21:03:16",
+   "to": "2023-01-15 23:33:57",
+   "hours": 50.51,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-01-20 20:51:16",
+   "to": "2023-01-22 23:02:00",
+   "hours": 50.18,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-01-27 20:49:10",
+   "to": "2023-01-29 23:17:36",
+   "hours": 50.47,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-02-03 21:11:21",
+   "to": "2023-02-05 23:36:33",
+   "hours": 50.42,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-02-10 21:24:12",
+   "to": "2023-02-12 23:47:59",
+   "hours": 50.4,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-02-17 20:38:28",
+   "to": "2023-02-20 00:01:36",
+   "hours": 51.39,
+   "class": "weekend",
+   "note": "51.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-02-24 21:23:28",
+   "to": "2023-02-27 00:08:58",
+   "hours": 50.76,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-03-03 20:27:54",
+   "to": "2023-03-05 23:20:27",
+   "hours": 50.88,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-03-10 20:44:01",
+   "to": "2023-03-12 22:04:54",
+   "hours": 49.35,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 48h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-03-17 20:00:01",
+   "to": "2023-03-19 22:05:05",
+   "hours": 50.08,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-03-24 20:55:44",
+   "to": "2023-03-26 23:26:12",
+   "hours": 50.51,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-03-31 20:56:26",
+   "to": "2023-04-02 22:58:03",
+   "hours": 50.03,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-04-06 19:05:38",
+   "to": "2023-04-09 22:03:15",
+   "hours": 74.96,
+   "class": "weekend",
+   "note": "75.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-04-14 19:31:44",
+   "to": "2023-04-16 22:09:11",
+   "hours": 50.62,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-04-21 20:36:55",
+   "to": "2023-04-24 00:25:32",
+   "hours": 51.81,
+   "class": "weekend",
+   "note": "51.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-04-28 19:55:25",
+   "to": "2023-04-30 22:46:27",
+   "hours": 50.85,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-05-05 19:33:26",
+   "to": "2023-05-07 22:46:18",
+   "hours": 51.21,
+   "class": "weekend",
+   "note": "51.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-05-12 19:36:03",
+   "to": "2023-05-15 00:00:13",
+   "hours": 52.4,
+   "class": "weekend",
+   "note": "52.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-05-19 20:05:22",
+   "to": "2023-05-22 00:40:43",
+   "hours": 52.59,
+   "class": "weekend",
+   "note": "52.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-05-26 19:49:26",
+   "to": "2023-05-29 00:12:25",
+   "hours": 52.38,
+   "class": "weekend",
+   "note": "52.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-05-29 16:15:43",
+   "to": "2023-05-30 00:24:10",
+   "hours": 8.14,
+   "class": "holiday",
+   "note": "Memorial Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-06-02 19:38:04",
+   "to": "2023-06-04 22:44:29",
+   "hours": 51.11,
+   "class": "weekend",
+   "note": "51.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-06-09 19:22:35",
+   "to": "2023-06-11 22:12:33",
+   "hours": 50.83,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-06-16 20:04:26",
+   "to": "2023-06-19 00:27:59",
+   "hours": 52.39,
+   "class": "weekend",
+   "note": "52.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-06-19 16:48:09",
+   "to": "2023-06-19 23:00:07",
+   "hours": 6.2,
+   "class": "holiday",
+   "note": "Juneteenth",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-06-23 19:51:00",
+   "to": "2023-06-25 22:48:34",
+   "hours": 50.96,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-06-30 19:29:18",
+   "to": "2023-07-02 22:15:10",
+   "hours": 50.76,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-07-03 17:41:47",
+   "to": "2023-07-04 01:15:43",
+   "hours": 7.57,
+   "class": "holiday",
+   "note": "Independence Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-07-07 19:56:44",
+   "to": "2023-07-10 00:15:12",
+   "hours": 52.31,
+   "class": "weekend",
+   "note": "52.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-07-14 20:29:03",
+   "to": "2023-07-17 00:02:42",
+   "hours": 51.56,
+   "class": "weekend",
+   "note": "51.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-07-21 20:24:47",
+   "to": "2023-07-24 00:06:45",
+   "hours": 51.7,
+   "class": "weekend",
+   "note": "51.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-07-28 20:05:01",
+   "to": "2023-07-30 23:35:55",
+   "hours": 51.52,
+   "class": "weekend",
+   "note": "51.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-08-04 19:56:50",
+   "to": "2023-08-06 22:42:29",
+   "hours": 50.76,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-08-11 19:50:01",
+   "to": "2023-08-13 23:34:41",
+   "hours": 51.74,
+   "class": "weekend",
+   "note": "51.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-08-18 19:57:36",
+   "to": "2023-08-20 23:25:38",
+   "hours": 51.47,
+   "class": "weekend",
+   "note": "51.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-08-25 20:00:00",
+   "to": "2023-08-27 23:57:55",
+   "hours": 51.97,
+   "class": "weekend",
+   "note": "52.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-09-01 20:47:49",
+   "to": "2023-09-04 01:12:12",
+   "hours": 52.41,
+   "class": "weekend",
+   "note": "52.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-09-08 19:30:22",
+   "to": "2023-09-10 22:37:43",
+   "hours": 51.12,
+   "class": "weekend",
+   "note": "51.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-09-15 19:12:18",
+   "to": "2023-09-17 22:08:09",
+   "hours": 50.93,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-09-22 18:58:02",
+   "to": "2023-09-24 22:00:02",
+   "hours": 51.03,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-09-29 20:25:00",
+   "to": "2023-10-01 22:38:21",
+   "hours": 50.22,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-10-06 20:48:08",
+   "to": "2023-10-08 22:18:28",
+   "hours": 49.51,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-10-13 20:34:00",
+   "to": "2023-10-15 22:54:54",
+   "hours": 50.35,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-10-20 20:10:01",
+   "to": "2023-10-22 22:25:56",
+   "hours": 50.27,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-10-27 19:59:19",
+   "to": "2023-10-29 22:06:59",
+   "hours": 50.13,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-11-03 20:26:16",
+   "to": "2023-11-06 00:04:44",
+   "hours": 51.64,
+   "class": "weekend",
+   "note": "51.6h (DST-adjusted expected 50h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-11-10 21:08:17",
+   "to": "2023-11-12 23:49:01",
+   "hours": 50.68,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-11-17 21:43:16",
+   "to": "2023-11-20 00:01:05",
+   "hours": 50.3,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-11-24 17:43:09",
+   "to": "2023-11-26 23:07:23",
+   "hours": 53.4,
+   "class": "weekend",
+   "note": "53.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-12-01 21:10:43",
+   "to": "2023-12-03 23:12:51",
+   "hours": 50.04,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-12-08 20:47:03",
+   "to": "2023-12-10 23:02:23",
+   "hours": 50.26,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-12-15 20:55:55",
+   "to": "2023-12-17 23:03:46",
+   "hours": 50.13,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-12-22 20:51:23",
+   "to": "2023-12-25 23:40:49",
+   "hours": 74.82,
+   "class": "weekend",
+   "note": "74.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2023-12-29 20:25:40",
+   "to": "2024-01-01 23:07:28",
+   "hours": 74.7,
+   "class": "weekend",
+   "note": "74.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-01-05 21:29:29",
+   "to": "2024-01-07 23:57:21",
+   "hours": 50.46,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-01-12 20:32:35",
+   "to": "2024-01-14 23:10:08",
+   "hours": 50.63,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-01-15 16:54:30",
+   "to": "2024-01-15 23:30:15",
+   "hours": 6.6,
+   "class": "holiday",
+   "note": "MLK Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-01-19 20:47:23",
+   "to": "2024-01-21 23:47:46",
+   "hours": 51.01,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-01-26 20:40:34",
+   "to": "2024-01-28 23:06:25",
+   "hours": 50.43,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-02-02 20:31:08",
+   "to": "2024-02-04 23:06:56",
+   "hours": 50.6,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-02-09 20:03:01",
+   "to": "2024-02-11 23:04:47",
+   "hours": 51.03,
+   "class": "weekend",
+   "note": "51.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-02-16 20:47:07",
+   "to": "2024-02-18 23:17:03",
+   "hours": 50.5,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-02-23 20:17:00",
+   "to": "2024-02-25 23:02:00",
+   "hours": 50.75,
+   "class": "weekend",
+   "note": "50.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-03-01 20:15:52",
+   "to": "2024-03-03 23:12:23",
+   "hours": 50.94,
+   "class": "weekend",
+   "note": "50.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-03-08 21:05:04",
+   "to": "2024-03-10 22:54:07",
+   "hours": 49.82,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 48h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-03-15 20:44:11",
+   "to": "2024-03-17 23:12:22",
+   "hours": 50.47,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-03-22 20:49:11",
+   "to": "2024-03-24 23:02:19",
+   "hours": 50.22,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-03-28 20:54:52",
+   "to": "2024-03-31 22:04:30",
+   "hours": 73.16,
+   "class": "weekend",
+   "note": "73.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-04-05 20:50:02",
+   "to": "2024-04-07 22:06:20",
+   "hours": 49.27,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-04-12 20:18:39",
+   "to": "2024-04-14 22:01:00",
+   "hours": 49.71,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-04-19 20:19:22",
+   "to": "2024-04-21 22:05:17",
+   "hours": 49.77,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-04-26 20:00:02",
+   "to": "2024-04-28 22:02:59",
+   "hours": 50.05,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-05-03 20:13:05",
+   "to": "2024-05-05 22:02:26",
+   "hours": 49.82,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-05-10 20:08:03",
+   "to": "2024-05-12 22:20:44",
+   "hours": 50.21,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-05-17 20:36:40",
+   "to": "2024-05-19 22:02:33",
+   "hours": 49.43,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-05-24 19:42:53",
+   "to": "2024-05-26 22:06:06",
+   "hours": 50.39,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-05-31 20:28:24",
+   "to": "2024-06-02 22:10:05",
+   "hours": 49.69,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-06-07 20:35:29",
+   "to": "2024-06-09 22:03:38",
+   "hours": 49.47,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-06-14 20:03:47",
+   "to": "2024-06-16 22:22:36",
+   "hours": 50.31,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-06-21 20:20:37",
+   "to": "2024-06-23 22:53:28",
+   "hours": 50.55,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-06-28 20:02:39",
+   "to": "2024-06-30 22:26:49",
+   "hours": 50.4,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-07-05 20:32:24",
+   "to": "2024-07-07 22:41:35",
+   "hours": 50.15,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-07-12 20:40:10",
+   "to": "2024-07-14 22:15:53",
+   "hours": 49.6,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-07-19 20:55:10",
+   "to": "2024-07-21 22:32:55",
+   "hours": 49.63,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-07-26 20:00:08",
+   "to": "2024-07-28 22:06:35",
+   "hours": 50.11,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-08-02 20:32:51",
+   "to": "2024-08-04 22:03:34",
+   "hours": 49.51,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-08-09 20:21:30",
+   "to": "2024-08-11 22:24:32",
+   "hours": 50.05,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-08-16 20:32:26",
+   "to": "2024-08-18 22:04:42",
+   "hours": 49.54,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-08-23 20:48:09",
+   "to": "2024-08-25 22:34:35",
+   "hours": 49.77,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-08-30 20:14:17",
+   "to": "2024-09-01 22:42:11",
+   "hours": 50.47,
+   "class": "weekend",
+   "note": "50.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-09-06 20:13:13",
+   "to": "2024-09-08 22:32:29",
+   "hours": 50.32,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-09-13 20:04:35",
+   "to": "2024-09-15 22:01:19",
+   "hours": 49.95,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-09-20 20:55:26",
+   "to": "2024-09-22 23:09:00",
+   "hours": 50.23,
+   "class": "weekend",
+   "note": "50.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-09-27 20:11:18",
+   "to": "2024-09-29 22:02:47",
+   "hours": 49.86,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-10-04 20:49:21",
+   "to": "2024-10-06 22:24:08",
+   "hours": 49.58,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-10-11 20:30:28",
+   "to": "2024-10-13 22:04:33",
+   "hours": 49.57,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-10-18 20:37:36",
+   "to": "2024-10-20 22:06:26",
+   "hours": 49.48,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-10-25 20:23:16",
+   "to": "2024-10-27 22:03:32",
+   "hours": 49.67,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-11-01 20:22:25",
+   "to": "2024-11-03 23:05:01",
+   "hours": 50.71,
+   "class": "weekend",
+   "note": "50.7h (DST-adjusted expected 50h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-11-08 21:07:36",
+   "to": "2024-11-10 23:01:52",
+   "hours": 49.9,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-11-15 21:33:38",
+   "to": "2024-11-17 23:14:44",
+   "hours": 49.69,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-11-22 21:54:50",
+   "to": "2024-11-24 23:13:03",
+   "hours": 49.3,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-11-29 19:02:37",
+   "to": "2024-12-01 23:01:27",
+   "hours": 51.98,
+   "class": "weekend",
+   "note": "52.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-12-06 21:56:23",
+   "to": "2024-12-08 23:09:49",
+   "hours": 49.22,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-12-13 21:47:17",
+   "to": "2024-12-15 23:36:49",
+   "hours": 49.83,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-12-20 21:35:00",
+   "to": "2024-12-22 23:18:17",
+   "hours": 49.72,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-12-24 18:26:09",
+   "to": "2024-12-26 00:21:57",
+   "hours": 29.93,
+   "class": "holiday",
+   "note": "Christmas",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-12-27 21:54:20",
+   "to": "2024-12-29 23:55:23",
+   "hours": 50.02,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2024-12-31 20:15:49",
+   "to": "2025-01-01 23:01:06",
+   "hours": 26.75,
+   "class": "holiday",
+   "note": "New Year's Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-01-03 20:55:31",
+   "to": "2025-01-05 23:13:54",
+   "hours": 50.31,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-01-10 21:04:53",
+   "to": "2025-01-12 23:11:57",
+   "hours": 50.12,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-01-17 20:50:51",
+   "to": "2025-01-19 23:17:24",
+   "hours": 50.44,
+   "class": "weekend",
+   "note": "50.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-01-24 21:20:36",
+   "to": "2025-01-26 23:06:14",
+   "hours": 49.76,
+   "class": "weekend",
+   "note": "49.8h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-01-31 21:16:43",
+   "to": "2025-02-02 23:00:23",
+   "hours": 49.73,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-02-07 21:40:44",
+   "to": "2025-02-09 23:15:01",
+   "hours": 49.57,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-02-14 21:00:53",
+   "to": "2025-02-16 23:00:32",
+   "hours": 49.99,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-02-21 21:22:43",
+   "to": "2025-02-23 23:14:15",
+   "hours": 49.86,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-02-28 21:21:36",
+   "to": "2025-03-02 23:04:51",
+   "hours": 49.72,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-03-07 21:41:55",
+   "to": "2025-03-09 22:12:31",
+   "hours": 48.51,
+   "class": "weekend",
+   "note": "48.5h (DST-adjusted expected 48h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-03-14 20:07:12",
+   "to": "2025-03-16 22:00:52",
+   "hours": 49.89,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-03-21 20:09:52",
+   "to": "2025-03-23 22:00:55",
+   "hours": 49.85,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-03-28 20:46:55",
+   "to": "2025-03-30 22:08:18",
+   "hours": 49.36,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-04-04 20:47:56",
+   "to": "2025-04-06 22:05:15",
+   "hours": 49.29,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-04-11 20:31:34",
+   "to": "2025-04-13 22:02:14",
+   "hours": 49.51,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-04-17 20:37:20",
+   "to": "2025-04-20 22:08:51",
+   "hours": 73.53,
+   "class": "weekend",
+   "note": "73.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-04-25 20:37:03",
+   "to": "2025-04-27 22:06:29",
+   "hours": 49.49,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-05-02 20:23:05",
+   "to": "2025-05-04 22:07:48",
+   "hours": 49.75,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-05-09 20:46:21",
+   "to": "2025-05-11 22:09:14",
+   "hours": 49.38,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-05-16 20:39:54",
+   "to": "2025-05-18 22:04:58",
+   "hours": 49.42,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-05-23 20:09:08",
+   "to": "2025-05-25 22:02:31",
+   "hours": 49.89,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-05-30 20:06:12",
+   "to": "2025-06-01 22:02:16",
+   "hours": 49.93,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-06-06 20:14:56",
+   "to": "2025-06-08 22:07:46",
+   "hours": 49.88,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-06-13 20:04:55",
+   "to": "2025-06-15 22:00:31",
+   "hours": 49.93,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-06-20 20:02:48",
+   "to": "2025-06-22 22:01:35",
+   "hours": 49.98,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-06-27 20:29:06",
+   "to": "2025-06-29 22:05:49",
+   "hours": 49.61,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-07-04 16:03:59",
+   "to": "2025-07-06 22:01:05",
+   "hours": 53.95,
+   "class": "weekend",
+   "note": "54.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-07-11 20:45:14",
+   "to": "2025-07-13 22:01:49",
+   "hours": 49.28,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-07-18 20:31:59",
+   "to": "2025-07-20 22:11:25",
+   "hours": 49.66,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-07-25 20:54:29",
+   "to": "2025-07-27 22:15:50",
+   "hours": 49.36,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-08-01 20:36:29",
+   "to": "2025-08-03 22:16:19",
+   "hours": 49.66,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-08-08 20:35:08",
+   "to": "2025-08-10 22:17:23",
+   "hours": 49.7,
+   "class": "weekend",
+   "note": "49.7h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-08-15 19:56:12",
+   "to": "2025-08-17 22:00:14",
+   "hours": 50.07,
+   "class": "weekend",
+   "note": "50.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-08-22 19:59:26",
+   "to": "2025-08-24 22:02:01",
+   "hours": 50.04,
+   "class": "weekend",
+   "note": "50.0h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-08-29 20:33:40",
+   "to": "2025-08-31 22:10:11",
+   "hours": 49.61,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-09-05 20:44:22",
+   "to": "2025-09-07 22:04:27",
+   "hours": 49.33,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-09-12 20:54:00",
+   "to": "2025-09-14 22:28:16",
+   "hours": 49.57,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-09-19 20:54:20",
+   "to": "2025-09-21 22:16:05",
+   "hours": 49.36,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-09-26 20:41:34",
+   "to": "2025-09-28 22:04:43",
+   "hours": 49.39,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-10-03 20:24:40",
+   "to": "2025-10-05 22:02:41",
+   "hours": 49.63,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-10-10 20:52:20",
+   "to": "2025-10-12 22:13:04",
+   "hours": 49.35,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-10-17 20:56:15",
+   "to": "2025-10-19 22:08:34",
+   "hours": 49.21,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-10-24 20:38:47",
+   "to": "2025-10-26 22:03:57",
+   "hours": 49.42,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-10-31 20:25:29",
+   "to": "2025-11-02 23:04:05",
+   "hours": 50.64,
+   "class": "weekend",
+   "note": "50.6h (DST-adjusted expected 50h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-11-07 21:49:51",
+   "to": "2025-11-09 23:11:46",
+   "hours": 49.37,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-11-14 21:40:22",
+   "to": "2025-11-16 23:04:41",
+   "hours": 49.41,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-11-21 21:34:30",
+   "to": "2025-11-23 23:02:30",
+   "hours": 49.47,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-11-28 19:28:18",
+   "to": "2025-11-30 23:04:47",
+   "hours": 51.61,
+   "class": "weekend",
+   "note": "51.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-12-05 21:54:23",
+   "to": "2025-12-07 23:12:31",
+   "hours": 49.3,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-12-12 21:29:17",
+   "to": "2025-12-14 23:02:40",
+   "hours": 49.56,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-12-19 21:35:57",
+   "to": "2025-12-21 23:05:57",
+   "hours": 49.5,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-12-24 18:31:48",
+   "to": "2025-12-26 00:58:50",
+   "hours": 30.45,
+   "class": "holiday",
+   "note": "Christmas",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-12-26 21:55:05",
+   "to": "2025-12-28 23:04:20",
+   "hours": 49.15,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2025-12-31 21:52:59",
+   "to": "2026-01-01 23:04:33",
+   "hours": 25.19,
+   "class": "holiday",
+   "note": "New Year's Day",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-01-02 21:52:50",
+   "to": "2026-01-04 23:05:15",
+   "hours": 49.21,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-01-09 21:50:34",
+   "to": "2026-01-11 23:04:50",
+   "hours": 49.24,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-01-16 21:43:33",
+   "to": "2026-01-18 23:02:16",
+   "hours": 49.31,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-01-23 21:49:41",
+   "to": "2026-01-25 23:02:37",
+   "hours": 49.22,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-01-30 21:53:32",
+   "to": "2026-02-01 23:03:27",
+   "hours": 49.17,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-02-06 21:52:42",
+   "to": "2026-02-08 23:05:59",
+   "hours": 49.22,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-02-13 21:50:19",
+   "to": "2026-02-15 23:04:08",
+   "hours": 49.23,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-02-20 21:49:59",
+   "to": "2026-02-22 23:04:51",
+   "hours": 49.25,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-02-27 21:45:10",
+   "to": "2026-03-01 23:02:01",
+   "hours": 49.28,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-03-06 21:45:10",
+   "to": "2026-03-08 22:02:16",
+   "hours": 48.28,
+   "class": "weekend",
+   "note": "48.3h (DST-adjusted expected 48h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-03-13 20:52:33",
+   "to": "2026-03-15 22:06:57",
+   "hours": 49.24,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-03-20 20:53:18",
+   "to": "2026-03-22 22:06:21",
+   "hours": 49.22,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-03-27 20:54:54",
+   "to": "2026-03-29 22:04:44",
+   "hours": 49.16,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-04-02 20:57:39",
+   "to": "2026-04-05 22:06:29",
+   "hours": 73.15,
+   "class": "weekend",
+   "note": "73.1h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-04-10 20:36:31",
+   "to": "2026-04-12 22:02:25",
+   "hours": 49.43,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-04-17 20:54:15",
+   "to": "2026-04-19 22:05:24",
+   "hours": 49.19,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-04-24 20:52:15",
+   "to": "2026-04-26 22:07:09",
+   "hours": 49.25,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-05-01 20:25:20",
+   "to": "2026-05-03 22:02:09",
+   "hours": 49.61,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-05-08 20:36:14",
+   "to": "2026-05-10 22:03:00",
+   "hours": 49.45,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-05-15 20:49:16",
+   "to": "2026-05-17 22:05:32",
+   "hours": 49.27,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-05-22 20:49:00",
+   "to": "2026-05-24 22:06:53",
+   "hours": 49.3,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-05-29 20:33:02",
+   "to": "2026-05-31 22:02:39",
+   "hours": 49.49,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-06-05 20:41:18",
+   "to": "2026-06-07 22:02:15",
+   "hours": 49.35,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-06-12 20:31:45",
+   "to": "2026-06-14 22:02:16",
+   "hours": 49.51,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-06-19 16:58:57",
+   "to": "2026-06-21 22:11:57",
+   "hours": 53.22,
+   "class": "weekend",
+   "note": "53.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-06-26 20:54:27",
+   "to": "2026-06-28 22:05:36",
+   "hours": 49.19,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-07-03 16:58:38",
+   "to": "2026-07-05 22:08:35",
+   "hours": 53.17,
+   "class": "weekend",
+   "note": "53.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-07-10 20:36:03",
+   "to": "2026-07-12 22:02:05",
+   "hours": 49.43,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-07-17 20:53:26",
+   "to": "2026-07-19 22:10:15",
+   "hours": 49.28,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-07-24 20:53:34",
+   "to": "2026-07-26 22:08:56",
+   "hours": 49.26,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-07-31 20:53:59",
+   "to": "2026-08-02 22:07:13",
+   "hours": 49.22,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-08-07 20:36:36",
+   "to": "2026-08-09 22:03:17",
+   "hours": 49.44,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-08-14 20:39:07",
+   "to": "2026-08-16 22:06:06",
+   "hours": 49.45,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-08-21 20:44:58",
+   "to": "2026-08-23 22:03:31",
+   "hours": 49.31,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-08-28 20:50:32",
+   "to": "2026-08-30 22:05:55",
+   "hours": 49.26,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-09-04 20:32:23",
+   "to": "2026-09-06 22:07:01",
+   "hours": 49.58,
+   "class": "weekend",
+   "note": "49.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-09-11 20:44:28",
+   "to": "2026-09-13 22:04:47",
+   "hours": 49.34,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-09-18 20:38:58",
+   "to": "2026-09-20 22:05:01",
+   "hours": 49.43,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-09-25 20:42:22",
+   "to": "2026-09-27 22:05:24",
+   "hours": 49.38,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-10-02 20:53:01",
+   "to": "2026-10-04 22:08:27",
+   "hours": 49.26,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-10-09 20:40:14",
+   "to": "2026-10-11 22:10:51",
+   "hours": 49.51,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-10-16 20:45:04",
+   "to": "2026-10-18 22:04:52",
+   "hours": 49.33,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-10-23 20:55:08",
+   "to": "2026-10-25 22:21:21",
+   "hours": 49.44,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-10-30 20:49:14",
+   "to": "2026-11-01 23:06:36",
+   "hours": 50.29,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 50h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-11-06 21:09:52",
+   "to": "2026-11-08 23:02:43",
+   "hours": 49.88,
+   "class": "weekend",
+   "note": "49.9h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-11-13 21:54:35",
+   "to": "2026-11-15 23:06:09",
+   "hours": 49.19,
+   "class": "weekend",
+   "note": "49.2h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-11-20 21:48:39",
+   "to": "2026-11-22 23:03:58",
+   "hours": 49.26,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
    "from": "2026-11-27 19:28:28",
    "to": "2026-11-29 23:05:35",
    "hours": 51.62,
    "class": "weekend",
    "note": "51.6h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-12-04 21:51:43",
+   "to": "2026-12-06 23:07:02",
+   "hours": 49.26,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-12-11 21:36:36",
+   "to": "2026-12-13 23:03:47",
+   "hours": 49.45,
+   "class": "weekend",
+   "note": "49.5h (DST-adjusted expected 49h)",
    "tf": "t750"
   }
  ],
@@ -6187,7 +8791,8 @@
    "weekend": 1
   },
   "t750": {
-   "weekend": 1
+   "weekend": 309,
+   "holiday": 15
   }
  },
  "hole_map": {
@@ -6233,7 +8838,27 @@
    "2023-12-31"
   ],
   "t100": [],
-  "t750": []
+  "t750": [
+   "2021-07-25",
+   "2021-12-12",
+   "2022-12-25",
+   "2023-01-01",
+   "2023-02-19",
+   "2023-02-26",
+   "2023-04-23",
+   "2023-05-14",
+   "2023-05-21",
+   "2023-05-28",
+   "2023-06-18",
+   "2023-07-09",
+   "2023-07-16",
+   "2023-07-23",
+   "2023-09-03",
+   "2023-11-05",
+   "2023-11-19",
+   "2023-12-24",
+   "2023-12-31"
+  ]
  },
  "weekend_seams": {
   "d1": [],
@@ -12662,12 +15287,2721 @@
   ],
   "t750": [
    {
+    "from": "2026-11-06 21:09:52",
+    "to": "2026-11-08 23:02:43",
+    "prev_close": 51.875,
+    "reopen": 51.49,
+    "drift": -0.385,
+    "drift_pct": -0.7422,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-12-05 21:54:23",
+    "to": "2025-12-07 23:12:31",
+    "prev_close": 58.322,
+    "reopen": 58.679,
+    "drift": 0.357,
+    "drift_pct": 0.6121,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-01-30 21:53:32",
+    "to": "2026-02-01 23:03:27",
+    "prev_close": 83.558,
+    "reopen": 83.277,
+    "drift": -0.281,
+    "drift_pct": -0.3363,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-03-11 20:53:01",
+    "to": "2022-03-13 22:04:06",
+    "prev_close": 25.75,
+    "reopen": 25.702,
+    "drift": -0.048,
+    "drift_pct": -0.1864,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-03-06 21:45:10",
+    "to": "2026-03-08 22:02:16",
+    "prev_close": 83.772,
+    "reopen": 83.923,
+    "drift": 0.151,
+    "drift_pct": 0.1803,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-01-29 21:16:16",
+    "to": "2021-01-31 23:00:08",
+    "prev_close": 28.555,
+    "reopen": 28.603,
+    "drift": 0.048,
+    "drift_pct": 0.1681,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-02-14 21:00:53",
+    "to": "2025-02-16 23:00:32",
+    "prev_close": 32.153,
+    "reopen": 32.102,
+    "drift": -0.051,
+    "drift_pct": -0.1586,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-09-22 18:58:02",
+    "to": "2023-09-24 22:00:02",
+    "prev_close": 23.545,
+    "reopen": 23.51,
+    "drift": -0.035,
+    "drift_pct": -0.1487,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-03-17 20:00:01",
+    "to": "2023-03-19 22:05:05",
+    "prev_close": 22.626,
+    "reopen": 22.646,
+    "drift": 0.02,
+    "drift_pct": 0.0884,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-08-08 20:35:08",
+    "to": "2025-08-10 22:17:23",
+    "prev_close": 38.306,
+    "reopen": 38.283,
+    "drift": -0.023,
+    "drift_pct": -0.06,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-10-21 20:54:40",
+    "to": "2022-10-23 22:15:04",
+    "prev_close": 19.415,
+    "reopen": 19.426,
+    "drift": 0.011,
+    "drift_pct": 0.0567,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-11-28 19:28:18",
+    "to": "2025-11-30 23:04:47",
+    "prev_close": 56.751,
+    "reopen": 56.721,
+    "drift": -0.03,
+    "drift_pct": -0.0529,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-03-27 20:54:54",
+    "to": "2026-03-29 22:04:44",
+    "prev_close": 69.334,
+    "reopen": 69.299,
+    "drift": -0.035,
+    "drift_pct": -0.0505,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-12-26 21:55:05",
+    "to": "2025-12-28 23:04:20",
+    "prev_close": 81.283,
+    "reopen": 81.318,
+    "drift": 0.035,
+    "drift_pct": 0.0431,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-01-24 21:20:36",
+    "to": "2025-01-26 23:06:14",
+    "prev_close": 30.573,
+    "reopen": 30.561,
+    "drift": -0.012,
+    "drift_pct": -0.0393,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-11-04 19:56:22",
+    "to": "2022-11-06 23:03:42",
+    "prev_close": 20.466,
+    "reopen": 20.474,
+    "drift": 0.008,
+    "drift_pct": 0.0391,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-04-26 20:00:02",
+    "to": "2024-04-28 22:02:59",
+    "prev_close": 27.159,
+    "reopen": 27.149,
+    "drift": -0.01,
+    "drift_pct": -0.0368,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-02-25 21:29:59",
+    "to": "2022-02-27 23:07:14",
+    "prev_close": 24.584,
+    "reopen": 24.575,
+    "drift": -0.009,
+    "drift_pct": -0.0366,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-04-01 19:36:30",
+    "to": "2022-04-03 22:04:02",
+    "prev_close": 24.612,
+    "reopen": 24.603,
+    "drift": -0.009,
+    "drift_pct": -0.0366,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-02-27 21:45:10",
+    "to": "2026-03-01 23:02:01",
+    "prev_close": 94.879,
+    "reopen": 94.913,
+    "drift": 0.034,
+    "drift_pct": 0.0358,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-10-11 20:30:28",
+    "to": "2024-10-13 22:04:33",
+    "prev_close": 30.921,
+    "reopen": 30.932,
+    "drift": 0.011,
+    "drift_pct": 0.0356,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-10-07 20:12:33",
+    "to": "2022-10-09 22:13:55",
+    "prev_close": 20.136,
+    "reopen": 20.143,
+    "drift": 0.007,
+    "drift_pct": 0.0348,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-03-01 20:15:52",
+    "to": "2024-03-03 23:12:23",
+    "prev_close": 23.152,
+    "reopen": 23.144,
+    "drift": -0.008,
+    "drift_pct": -0.0346,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-03-13 20:52:33",
+    "to": "2026-03-15 22:06:57",
+    "prev_close": 80.236,
+    "reopen": 80.263,
+    "drift": 0.027,
+    "drift_pct": 0.0337,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-02-26 21:10:44",
+    "to": "2021-02-28 23:02:25",
+    "prev_close": 26.72,
+    "reopen": 26.712,
+    "drift": -0.008,
+    "drift_pct": -0.0299,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-05-13 19:36:04",
+    "to": "2022-05-15 22:13:51",
+    "prev_close": 21.189,
+    "reopen": 21.195,
+    "drift": 0.006,
+    "drift_pct": 0.0283,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-03-03 20:27:54",
+    "to": "2023-03-05 23:20:27",
+    "prev_close": 21.188,
+    "reopen": 21.194,
+    "drift": 0.006,
+    "drift_pct": 0.0283,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-07-31 20:53:59",
+    "to": "2026-08-02 22:07:13",
+    "prev_close": 58.527,
+    "reopen": 58.511,
+    "drift": -0.016,
+    "drift_pct": -0.0273,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-03-19 20:37:52",
+    "to": "2021-03-21 22:16:36",
+    "prev_close": 26.061,
+    "reopen": 26.068,
+    "drift": 0.007,
+    "drift_pct": 0.0269,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-09-09 20:48:56",
+    "to": "2022-09-11 23:00:01",
+    "prev_close": 18.978,
+    "reopen": 18.973,
+    "drift": -0.005,
+    "drift_pct": -0.0263,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-10-27 19:59:19",
+    "to": "2023-10-29 22:06:59",
+    "prev_close": 23.151,
+    "reopen": 23.145,
+    "drift": -0.006,
+    "drift_pct": -0.0259,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-01-02 21:52:50",
+    "to": "2026-01-04 23:05:15",
+    "prev_close": 73.283,
+    "reopen": 73.302,
+    "drift": 0.019,
+    "drift_pct": 0.0259,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-11-07 21:49:51",
+    "to": "2025-11-09 23:11:46",
+    "prev_close": 48.561,
+    "reopen": 48.549,
+    "drift": -0.012,
+    "drift_pct": -0.0247,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-09-17 19:48:05",
+    "to": "2021-09-19 22:05:58",
+    "prev_close": 22.412,
+    "reopen": 22.417,
+    "drift": 0.005,
+    "drift_pct": 0.0223,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-09-02 19:45:54",
+    "to": "2022-09-04 22:01:10",
+    "prev_close": 18.021,
+    "reopen": 18.017,
+    "drift": -0.004,
+    "drift_pct": -0.0222,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-10-08 19:56:13",
+    "to": "2021-10-10 22:26:22",
+    "prev_close": 22.62,
+    "reopen": 22.625,
+    "drift": 0.005,
+    "drift_pct": 0.0221,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-10-01 19:28:45",
+    "to": "2021-10-03 22:29:35",
+    "prev_close": 22.704,
+    "reopen": 22.699,
+    "drift": -0.005,
+    "drift_pct": -0.022,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-08-18 19:57:36",
+    "to": "2023-08-20 23:25:38",
+    "prev_close": 22.757,
+    "reopen": 22.762,
+    "drift": 0.005,
+    "drift_pct": 0.022,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-10-14 19:50:24",
+    "to": "2022-10-16 22:30:53",
+    "prev_close": 18.322,
+    "reopen": 18.326,
+    "drift": 0.004,
+    "drift_pct": 0.0218,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-05-09 20:46:21",
+    "to": "2025-05-11 22:09:14",
+    "prev_close": 32.604,
+    "reopen": 32.597,
+    "drift": -0.007,
+    "drift_pct": -0.0215,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-01-20 20:51:16",
+    "to": "2023-01-22 23:02:00",
+    "prev_close": 23.968,
+    "reopen": 23.963,
+    "drift": -0.005,
+    "drift_pct": -0.0209,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-02-18 20:55:21",
+    "to": "2022-02-20 23:02:40",
+    "prev_close": 24.023,
+    "reopen": 24.018,
+    "drift": -0.005,
+    "drift_pct": -0.0208,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-01-15 21:14:24",
+    "to": "2021-01-17 23:07:07",
+    "prev_close": 24.788,
+    "reopen": 24.793,
+    "drift": 0.005,
+    "drift_pct": 0.0202,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-04-14 19:31:44",
+    "to": "2023-04-16 22:09:11",
+    "prev_close": 25.387,
+    "reopen": 25.382,
+    "drift": -0.005,
+    "drift_pct": -0.0197,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-04-16 20:03:16",
+    "to": "2021-04-18 22:21:56",
+    "prev_close": 25.944,
+    "reopen": 25.939,
+    "drift": -0.005,
+    "drift_pct": -0.0193,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-04-23 19:58:13",
+    "to": "2021-04-25 22:40:15",
+    "prev_close": 25.957,
+    "reopen": 25.962,
+    "drift": 0.005,
+    "drift_pct": 0.0193,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-06-18 20:25:32",
+    "to": "2021-06-20 22:07:37",
+    "prev_close": 25.881,
+    "reopen": 25.876,
+    "drift": -0.005,
+    "drift_pct": -0.0193,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-11-18 20:36:44",
+    "to": "2022-11-20 23:02:13",
+    "prev_close": 21.002,
+    "reopen": 21.006,
+    "drift": 0.004,
+    "drift_pct": 0.019,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-09-12 20:54:00",
+    "to": "2025-09-14 22:28:16",
+    "prev_close": 42.147,
+    "reopen": 42.155,
+    "drift": 0.008,
+    "drift_pct": 0.019,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-08-21 20:44:58",
+    "to": "2026-08-23 22:03:31",
+    "prev_close": 68.998,
+    "reopen": 69.011,
+    "drift": 0.013,
+    "drift_pct": 0.0188,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-05-01 20:25:20",
+    "to": "2026-05-03 22:02:09",
+    "prev_close": 75.694,
+    "reopen": 75.68,
+    "drift": -0.014,
+    "drift_pct": -0.0185,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-03-21 20:09:52",
+    "to": "2025-03-23 22:00:55",
+    "prev_close": 33.04,
+    "reopen": 33.034,
+    "drift": -0.006,
+    "drift_pct": -0.0182,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-09-29 20:25:00",
+    "to": "2023-10-01 22:38:21",
+    "prev_close": 22.126,
+    "reopen": 22.122,
+    "drift": -0.004,
+    "drift_pct": -0.0181,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-10-25 20:23:16",
+    "to": "2024-10-27 22:03:32",
+    "prev_close": 33.514,
+    "reopen": 33.508,
+    "drift": -0.006,
+    "drift_pct": -0.0179,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-04-19 20:19:22",
+    "to": "2024-04-21 22:05:17",
+    "prev_close": 28.57,
+    "reopen": 28.575,
+    "drift": 0.005,
+    "drift_pct": 0.0175,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-12-02 20:39:50",
+    "to": "2022-12-04 23:03:15",
+    "prev_close": 23.088,
+    "reopen": 23.092,
+    "drift": 0.004,
+    "drift_pct": 0.0173,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-03-24 20:55:44",
+    "to": "2023-03-26 23:26:12",
+    "prev_close": 23.184,
+    "reopen": 23.18,
+    "drift": -0.004,
+    "drift_pct": -0.0173,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-12-15 20:55:55",
+    "to": "2023-12-17 23:03:46",
+    "prev_close": 23.846,
+    "reopen": 23.842,
+    "drift": -0.004,
+    "drift_pct": -0.0168,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-08-23 20:48:09",
+    "to": "2024-08-25 22:34:35",
+    "prev_close": 29.818,
+    "reopen": 29.813,
+    "drift": -0.005,
+    "drift_pct": -0.0168,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-08-06 20:35:12",
+    "to": "2021-08-08 22:19:45",
+    "prev_close": 24.229,
+    "reopen": 24.225,
+    "drift": -0.004,
+    "drift_pct": -0.0165,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-10-31 20:25:29",
+    "to": "2025-11-02 23:04:05",
+    "prev_close": 48.643,
+    "reopen": 48.635,
+    "drift": -0.008,
+    "drift_pct": -0.0164,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-07-21 20:24:47",
+    "to": "2023-07-24 00:06:45",
+    "prev_close": 24.622,
+    "reopen": 24.618,
+    "drift": -0.004,
+    "drift_pct": -0.0162,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-03-22 20:49:11",
+    "to": "2024-03-24 23:02:19",
+    "prev_close": 24.657,
+    "reopen": 24.661,
+    "drift": 0.004,
+    "drift_pct": 0.0162,
+    "tf": "t750"
+   },
+   {
     "from": "2026-11-27 19:28:28",
     "to": "2026-11-29 23:05:35",
     "prev_close": 43.876,
     "reopen": 43.883,
     "drift": 0.007,
     "drift_pct": 0.016,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-04-09 20:09:37",
+    "to": "2021-04-11 23:00:00",
+    "prev_close": 25.225,
+    "reopen": 25.221,
+    "drift": -0.004,
+    "drift_pct": -0.0159,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-09-23 20:45:08",
+    "to": "2022-09-25 22:30:41",
+    "prev_close": 18.817,
+    "reopen": 18.814,
+    "drift": -0.003,
+    "drift_pct": -0.0159,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-11-22 21:54:50",
+    "to": "2024-11-24 23:13:03",
+    "prev_close": 31.417,
+    "reopen": 31.422,
+    "drift": 0.005,
+    "drift_pct": 0.0159,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-01-08 21:51:31",
+    "to": "2021-01-10 23:10:13",
+    "prev_close": 25.41,
+    "reopen": 25.406,
+    "drift": -0.004,
+    "drift_pct": -0.0157,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-02-21 21:22:43",
+    "to": "2025-02-23 23:14:15",
+    "prev_close": 32.648,
+    "reopen": 32.643,
+    "drift": -0.005,
+    "drift_pct": -0.0153,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-05-30 20:06:12",
+    "to": "2025-06-01 22:02:16",
+    "prev_close": 33.05,
+    "reopen": 33.045,
+    "drift": -0.005,
+    "drift_pct": -0.0151,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-04-05 20:50:02",
+    "to": "2024-04-07 22:06:20",
+    "prev_close": 27.357,
+    "reopen": 27.353,
+    "drift": -0.004,
+    "drift_pct": -0.0146,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-05-21 19:52:18",
+    "to": "2021-05-23 22:12:09",
+    "prev_close": 27.531,
+    "reopen": 27.527,
+    "drift": -0.004,
+    "drift_pct": -0.0145,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-10-24 20:38:47",
+    "to": "2025-10-26 22:03:57",
+    "prev_close": 48.487,
+    "reopen": 48.48,
+    "drift": -0.007,
+    "drift_pct": -0.0144,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-06-11 19:51:52",
+    "to": "2021-06-13 22:13:40",
+    "prev_close": 27.977,
+    "reopen": 27.981,
+    "drift": 0.004,
+    "drift_pct": 0.0143,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-02-03 21:11:21",
+    "to": "2023-02-05 23:36:33",
+    "prev_close": 22.303,
+    "reopen": 22.306,
+    "drift": 0.003,
+    "drift_pct": 0.0135,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-06-14 20:03:47",
+    "to": "2024-06-16 22:22:36",
+    "prev_close": 29.529,
+    "reopen": 29.533,
+    "drift": 0.004,
+    "drift_pct": 0.0135,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-06-23 19:51:00",
+    "to": "2023-06-25 22:48:34",
+    "prev_close": 22.438,
+    "reopen": 22.441,
+    "drift": 0.003,
+    "drift_pct": 0.0134,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-12-03 20:53:38",
+    "to": "2021-12-05 23:05:50",
+    "prev_close": 22.511,
+    "reopen": 22.514,
+    "drift": 0.003,
+    "drift_pct": 0.0133,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-05-24 19:42:53",
+    "to": "2024-05-26 22:06:06",
+    "prev_close": 30.418,
+    "reopen": 30.422,
+    "drift": 0.004,
+    "drift_pct": 0.0132,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-07-25 20:54:29",
+    "to": "2025-07-27 22:15:50",
+    "prev_close": 38.157,
+    "reopen": 38.152,
+    "drift": -0.005,
+    "drift_pct": -0.0131,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-06-12 20:31:45",
+    "to": "2026-06-14 22:02:16",
+    "prev_close": 69.023,
+    "reopen": 69.014,
+    "drift": -0.009,
+    "drift_pct": -0.013,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-05-26 19:49:26",
+    "to": "2023-05-29 00:12:25",
+    "prev_close": 23.265,
+    "reopen": 23.268,
+    "drift": 0.003,
+    "drift_pct": 0.0129,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-12-06 21:56:23",
+    "to": "2024-12-08 23:09:49",
+    "prev_close": 31.067,
+    "reopen": 31.063,
+    "drift": -0.004,
+    "drift_pct": -0.0129,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-06-02 19:38:04",
+    "to": "2023-06-04 22:44:29",
+    "prev_close": 23.589,
+    "reopen": 23.592,
+    "drift": 0.003,
+    "drift_pct": 0.0127,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-05-19 20:05:22",
+    "to": "2023-05-22 00:40:43",
+    "prev_close": 23.848,
+    "reopen": 23.845,
+    "drift": -0.003,
+    "drift_pct": -0.0126,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-12-29 20:25:40",
+    "to": "2024-01-01 23:07:28",
+    "prev_close": 23.82,
+    "reopen": 23.823,
+    "drift": 0.003,
+    "drift_pct": 0.0126,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-09-25 20:42:22",
+    "to": "2026-09-27 22:05:24",
+    "prev_close": 64.056,
+    "reopen": 64.064,
+    "drift": 0.008,
+    "drift_pct": 0.0125,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-06-09 19:22:35",
+    "to": "2023-06-11 22:12:33",
+    "prev_close": 24.235,
+    "reopen": 24.232,
+    "drift": -0.003,
+    "drift_pct": -0.0124,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-09-01 20:47:49",
+    "to": "2023-09-04 01:12:12",
+    "prev_close": 24.165,
+    "reopen": 24.168,
+    "drift": 0.003,
+    "drift_pct": 0.0124,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-12-22 20:51:23",
+    "to": "2023-12-25 23:40:49",
+    "prev_close": 24.24,
+    "reopen": 24.237,
+    "drift": -0.003,
+    "drift_pct": -0.0124,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-11-24 17:43:09",
+    "to": "2023-11-26 23:07:23",
+    "prev_close": 24.369,
+    "reopen": 24.366,
+    "drift": -0.003,
+    "drift_pct": -0.0123,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-09-03 19:36:32",
+    "to": "2021-09-05 22:10:52",
+    "prev_close": 24.788,
+    "reopen": 24.785,
+    "drift": -0.003,
+    "drift_pct": -0.0121,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-07-14 20:29:03",
+    "to": "2023-07-17 00:02:42",
+    "prev_close": 24.876,
+    "reopen": 24.873,
+    "drift": -0.003,
+    "drift_pct": -0.0121,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-10-30 20:49:14",
+    "to": "2026-11-01 23:06:36",
+    "prev_close": 49.431,
+    "reopen": 49.437,
+    "drift": 0.006,
+    "drift_pct": 0.0121,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-10-10 20:52:20",
+    "to": "2025-10-12 22:13:04",
+    "prev_close": 50.351,
+    "reopen": 50.345,
+    "drift": -0.006,
+    "drift_pct": -0.0119,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-11-20 21:48:39",
+    "to": "2026-11-22 23:03:58",
+    "prev_close": 42.073,
+    "reopen": 42.078,
+    "drift": 0.005,
+    "drift_pct": 0.0119,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-03-04 21:23:12",
+    "to": "2022-03-06 23:08:09",
+    "prev_close": 25.967,
+    "reopen": 25.97,
+    "drift": 0.003,
+    "drift_pct": 0.0116,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-03-12 21:38:46",
+    "to": "2021-03-14 23:29:58",
+    "prev_close": 26.012,
+    "reopen": 26.015,
+    "drift": 0.003,
+    "drift_pct": 0.0115,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-07-22 19:39:51",
+    "to": "2022-07-24 22:00:49",
+    "prev_close": 18.586,
+    "reopen": 18.588,
+    "drift": 0.002,
+    "drift_pct": 0.0108,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-05-29 20:33:02",
+    "to": "2026-05-31 22:02:39",
+    "prev_close": 74.379,
+    "reopen": 74.387,
+    "drift": 0.008,
+    "drift_pct": 0.0108,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-05-28 20:00:10",
+    "to": "2021-05-30 23:09:32",
+    "prev_close": 27.948,
+    "reopen": 27.951,
+    "drift": 0.003,
+    "drift_pct": 0.0107,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-09-18 20:38:58",
+    "to": "2026-09-20 22:05:01",
+    "prev_close": 66.297,
+    "reopen": 66.304,
+    "drift": 0.007,
+    "drift_pct": 0.0106,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-10-28 20:14:16",
+    "to": "2022-10-30 23:00:45",
+    "prev_close": 19.214,
+    "reopen": 19.212,
+    "drift": -0.002,
+    "drift_pct": -0.0104,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-06-28 20:02:39",
+    "to": "2024-06-30 22:26:49",
+    "prev_close": 29.115,
+    "reopen": 29.112,
+    "drift": -0.003,
+    "drift_pct": -0.0103,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-07-19 20:55:10",
+    "to": "2024-07-21 22:32:55",
+    "prev_close": 29.374,
+    "reopen": 29.371,
+    "drift": -0.003,
+    "drift_pct": -0.0102,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-08-05 19:40:00",
+    "to": "2022-08-07 22:02:07",
+    "prev_close": 19.86,
+    "reopen": 19.858,
+    "drift": -0.002,
+    "drift_pct": -0.0101,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-01-17 20:50:51",
+    "to": "2025-01-19 23:17:24",
+    "prev_close": 30.322,
+    "reopen": 30.325,
+    "drift": 0.003,
+    "drift_pct": 0.0099,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-12-12 21:29:17",
+    "to": "2025-12-14 23:02:40",
+    "prev_close": 61.827,
+    "reopen": 61.821,
+    "drift": -0.006,
+    "drift_pct": -0.0097,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-08-12 19:59:24",
+    "to": "2022-08-14 22:55:14",
+    "prev_close": 20.78,
+    "reopen": 20.782,
+    "drift": 0.002,
+    "drift_pct": 0.0096,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-03-10 20:44:01",
+    "to": "2023-03-12 22:04:54",
+    "prev_close": 20.808,
+    "reopen": 20.806,
+    "drift": -0.002,
+    "drift_pct": -0.0096,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-11-08 21:07:36",
+    "to": "2024-11-10 23:01:52",
+    "prev_close": 31.271,
+    "reopen": 31.274,
+    "drift": 0.003,
+    "drift_pct": 0.0096,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-11-25 17:27:04",
+    "to": "2022-11-27 23:31:19",
+    "prev_close": 21.281,
+    "reopen": 21.279,
+    "drift": -0.002,
+    "drift_pct": -0.0094,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-05-02 20:23:05",
+    "to": "2025-05-04 22:07:48",
+    "prev_close": 32.023,
+    "reopen": 32.02,
+    "drift": -0.003,
+    "drift_pct": -0.0094,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-10-06 20:48:08",
+    "to": "2023-10-08 22:18:28",
+    "prev_close": 21.772,
+    "reopen": 21.77,
+    "drift": -0.002,
+    "drift_pct": -0.0092,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-09-24 19:06:27",
+    "to": "2021-09-26 22:05:48",
+    "prev_close": 22.431,
+    "reopen": 22.429,
+    "drift": -0.002,
+    "drift_pct": -0.0089,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-01-07 21:00:16",
+    "to": "2022-01-09 23:30:02",
+    "prev_close": 22.366,
+    "reopen": 22.368,
+    "drift": 0.002,
+    "drift_pct": 0.0089,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-01-28 20:49:00",
+    "to": "2022-01-30 23:00:11",
+    "prev_close": 22.42,
+    "reopen": 22.418,
+    "drift": -0.002,
+    "drift_pct": -0.0089,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-01-19 20:47:23",
+    "to": "2024-01-21 23:47:46",
+    "prev_close": 22.516,
+    "reopen": 22.518,
+    "drift": 0.002,
+    "drift_pct": 0.0089,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-06-30 19:29:18",
+    "to": "2023-07-02 22:15:10",
+    "prev_close": 22.751,
+    "reopen": 22.749,
+    "drift": -0.002,
+    "drift_pct": -0.0088,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-08-11 19:50:01",
+    "to": "2023-08-13 23:34:41",
+    "prev_close": 22.686,
+    "reopen": 22.688,
+    "drift": 0.002,
+    "drift_pct": 0.0088,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-10-13 20:34:00",
+    "to": "2023-10-15 22:54:54",
+    "prev_close": 22.639,
+    "reopen": 22.637,
+    "drift": -0.002,
+    "drift_pct": -0.0088,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-02-02 20:31:08",
+    "to": "2024-02-04 23:06:56",
+    "prev_close": 22.696,
+    "reopen": 22.694,
+    "drift": -0.002,
+    "drift_pct": -0.0088,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-02-09 20:03:01",
+    "to": "2024-02-11 23:04:47",
+    "prev_close": 22.636,
+    "reopen": 22.634,
+    "drift": -0.002,
+    "drift_pct": -0.0088,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-07-07 19:56:44",
+    "to": "2023-07-10 00:15:12",
+    "prev_close": 23.037,
+    "reopen": 23.035,
+    "drift": -0.002,
+    "drift_pct": -0.0087,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-11-03 20:26:16",
+    "to": "2023-11-06 00:04:44",
+    "prev_close": 23.117,
+    "reopen": 23.115,
+    "drift": -0.002,
+    "drift_pct": -0.0087,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-01-05 21:29:29",
+    "to": "2024-01-07 23:57:21",
+    "prev_close": 23.104,
+    "reopen": 23.106,
+    "drift": 0.002,
+    "drift_pct": 0.0087,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-01-09 21:50:34",
+    "to": "2026-01-11 23:04:50",
+    "prev_close": 80.329,
+    "reopen": 80.336,
+    "drift": 0.007,
+    "drift_pct": 0.0087,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-10-15 19:21:34",
+    "to": "2021-10-17 22:26:22",
+    "prev_close": 23.322,
+    "reopen": 23.32,
+    "drift": -0.002,
+    "drift_pct": -0.0086,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-12-16 20:42:29",
+    "to": "2022-12-18 23:03:25",
+    "prev_close": 23.182,
+    "reopen": 23.18,
+    "drift": -0.002,
+    "drift_pct": -0.0086,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-01-27 20:49:10",
+    "to": "2023-01-29 23:17:36",
+    "prev_close": 23.602,
+    "reopen": 23.604,
+    "drift": 0.002,
+    "drift_pct": 0.0085,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-02-16 20:47:07",
+    "to": "2024-02-18 23:17:03",
+    "prev_close": 23.401,
+    "reopen": 23.403,
+    "drift": 0.002,
+    "drift_pct": 0.0085,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-06-26 20:54:27",
+    "to": "2026-06-28 22:05:36",
+    "prev_close": 59.101,
+    "reopen": 59.096,
+    "drift": -0.005,
+    "drift_pct": -0.0085,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-08-13 20:00:00",
+    "to": "2021-08-15 22:59:05",
+    "prev_close": 23.716,
+    "reopen": 23.714,
+    "drift": -0.002,
+    "drift_pct": -0.0084,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-09-10 20:36:04",
+    "to": "2021-09-12 23:33:49",
+    "prev_close": 23.79,
+    "reopen": 23.792,
+    "drift": 0.002,
+    "drift_pct": 0.0084,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-03-31 20:56:26",
+    "to": "2023-04-02 22:58:03",
+    "prev_close": 23.949,
+    "reopen": 23.947,
+    "drift": -0.002,
+    "drift_pct": -0.0084,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-07-10 20:36:03",
+    "to": "2026-07-12 22:02:05",
+    "prev_close": 59.274,
+    "reopen": 59.279,
+    "drift": 0.005,
+    "drift_pct": 0.0084,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-12-30 21:16:12",
+    "to": "2023-01-02 23:24:07",
+    "prev_close": 24.032,
+    "reopen": 24.034,
+    "drift": 0.002,
+    "drift_pct": 0.0083,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-10-22 19:42:33",
+    "to": "2021-10-24 22:35:52",
+    "prev_close": 24.376,
+    "reopen": 24.378,
+    "drift": 0.002,
+    "drift_pct": 0.0082,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-01-13 21:03:16",
+    "to": "2023-01-15 23:33:57",
+    "prev_close": 24.292,
+    "reopen": 24.294,
+    "drift": 0.002,
+    "drift_pct": 0.0082,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-07-28 20:05:01",
+    "to": "2023-07-30 23:35:55",
+    "prev_close": 24.353,
+    "reopen": 24.351,
+    "drift": -0.002,
+    "drift_pct": -0.0082,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-03-08 21:05:04",
+    "to": "2024-03-10 22:54:07",
+    "prev_close": 24.332,
+    "reopen": 24.33,
+    "drift": -0.002,
+    "drift_pct": -0.0082,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-04-08 19:58:46",
+    "to": "2022-04-10 22:20:30",
+    "prev_close": 24.837,
+    "reopen": 24.839,
+    "drift": 0.002,
+    "drift_pct": 0.0081,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-03-26 20:15:07",
+    "to": "2021-03-28 22:31:19",
+    "prev_close": 25.064,
+    "reopen": 25.066,
+    "drift": 0.002,
+    "drift_pct": 0.008,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-11-14 21:40:22",
+    "to": "2025-11-16 23:04:41",
+    "prev_close": 50.313,
+    "reopen": 50.317,
+    "drift": 0.004,
+    "drift_pct": 0.008,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-11-12 20:18:18",
+    "to": "2021-11-14 23:01:49",
+    "prev_close": 25.315,
+    "reopen": 25.313,
+    "drift": -0.002,
+    "drift_pct": -0.0079,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-01-22 21:00:09",
+    "to": "2021-01-24 23:13:39",
+    "prev_close": 25.544,
+    "reopen": 25.542,
+    "drift": -0.002,
+    "drift_pct": -0.0078,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-07-02 19:54:29",
+    "to": "2021-07-04 22:38:58",
+    "prev_close": 26.434,
+    "reopen": 26.436,
+    "drift": 0.002,
+    "drift_pct": 0.0076,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-08-29 20:33:40",
+    "to": "2025-08-31 22:10:11",
+    "prev_close": 39.6,
+    "reopen": 39.603,
+    "drift": 0.003,
+    "drift_pct": 0.0076,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-12-19 21:35:57",
+    "to": "2025-12-21 23:05:57",
+    "prev_close": 67.391,
+    "reopen": 67.396,
+    "drift": 0.005,
+    "drift_pct": 0.0074,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-10-23 20:55:08",
+    "to": "2026-10-25 22:21:21",
+    "prev_close": 54.102,
+    "reopen": 54.098,
+    "drift": -0.004,
+    "drift_pct": -0.0074,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-05-10 20:08:03",
+    "to": "2024-05-12 22:20:44",
+    "prev_close": 28.155,
+    "reopen": 28.157,
+    "drift": 0.002,
+    "drift_pct": 0.0071,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-07-26 20:00:08",
+    "to": "2024-07-28 22:06:35",
+    "prev_close": 27.993,
+    "reopen": 27.991,
+    "drift": -0.002,
+    "drift_pct": -0.0071,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-06-21 20:20:37",
+    "to": "2024-06-23 22:53:28",
+    "prev_close": 29.484,
+    "reopen": 29.482,
+    "drift": -0.002,
+    "drift_pct": -0.0068,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-01-10 21:04:53",
+    "to": "2025-01-12 23:11:57",
+    "prev_close": 30.427,
+    "reopen": 30.425,
+    "drift": -0.002,
+    "drift_pct": -0.0066,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-01-23 21:49:41",
+    "to": "2026-01-25 23:02:37",
+    "prev_close": 105.718,
+    "reopen": 105.711,
+    "drift": -0.007,
+    "drift_pct": -0.0066,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-07-12 20:40:10",
+    "to": "2024-07-14 22:15:53",
+    "prev_close": 30.748,
+    "reopen": 30.75,
+    "drift": 0.002,
+    "drift_pct": 0.0065,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-12-13 21:47:17",
+    "to": "2024-12-15 23:36:49",
+    "prev_close": 30.604,
+    "reopen": 30.606,
+    "drift": 0.002,
+    "drift_pct": 0.0065,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-01-31 21:16:43",
+    "to": "2025-02-02 23:00:23",
+    "prev_close": 31.423,
+    "reopen": 31.425,
+    "drift": 0.002,
+    "drift_pct": 0.0064,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-10-04 20:49:21",
+    "to": "2024-10-06 22:24:08",
+    "prev_close": 32.314,
+    "reopen": 32.316,
+    "drift": 0.002,
+    "drift_pct": 0.0062,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-05-16 20:39:54",
+    "to": "2025-05-18 22:04:58",
+    "prev_close": 32.295,
+    "reopen": 32.293,
+    "drift": -0.002,
+    "drift_pct": -0.0062,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-05-23 20:09:08",
+    "to": "2025-05-25 22:02:31",
+    "prev_close": 33.415,
+    "reopen": 33.413,
+    "drift": -0.002,
+    "drift_pct": -0.006,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-11-21 21:34:30",
+    "to": "2025-11-23 23:02:30",
+    "prev_close": 50.176,
+    "reopen": 50.173,
+    "drift": -0.003,
+    "drift_pct": -0.006,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-10-18 20:37:36",
+    "to": "2024-10-20 22:06:26",
+    "prev_close": 33.898,
+    "reopen": 33.9,
+    "drift": 0.002,
+    "drift_pct": 0.0059,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-03-14 20:07:12",
+    "to": "2025-03-16 22:00:52",
+    "prev_close": 33.847,
+    "reopen": 33.845,
+    "drift": -0.002,
+    "drift_pct": -0.0059,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-03-28 20:46:55",
+    "to": "2025-03-30 22:08:18",
+    "prev_close": 34.189,
+    "reopen": 34.191,
+    "drift": 0.002,
+    "drift_pct": 0.0058,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-10-17 20:56:15",
+    "to": "2025-10-19 22:08:34",
+    "prev_close": 51.52,
+    "reopen": 51.523,
+    "drift": 0.003,
+    "drift_pct": 0.0058,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-06-20 20:02:48",
+    "to": "2025-06-22 22:01:35",
+    "prev_close": 35.977,
+    "reopen": 35.979,
+    "drift": 0.002,
+    "drift_pct": 0.0056,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-06-06 20:14:56",
+    "to": "2025-06-08 22:07:46",
+    "prev_close": 36.075,
+    "reopen": 36.077,
+    "drift": 0.002,
+    "drift_pct": 0.0055,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-07-17 20:53:26",
+    "to": "2026-07-19 22:10:15",
+    "prev_close": 55.685,
+    "reopen": 55.682,
+    "drift": -0.003,
+    "drift_pct": -0.0054,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-07-15 19:37:18",
+    "to": "2022-07-17 22:09:18",
+    "prev_close": 18.709,
+    "reopen": 18.71,
+    "drift": 0.001,
+    "drift_pct": 0.0053,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-08-19 19:43:24",
+    "to": "2022-08-21 22:19:08",
+    "prev_close": 19.013,
+    "reopen": 19.014,
+    "drift": 0.001,
+    "drift_pct": 0.0053,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-08-26 19:50:50",
+    "to": "2022-08-28 22:16:10",
+    "prev_close": 18.832,
+    "reopen": 18.833,
+    "drift": 0.001,
+    "drift_pct": 0.0053,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-10-16 20:45:04",
+    "to": "2026-10-18 22:04:52",
+    "prev_close": 57.127,
+    "reopen": 57.124,
+    "drift": -0.003,
+    "drift_pct": -0.0053,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-07-08 19:59:34",
+    "to": "2022-07-10 22:27:59",
+    "prev_close": 19.303,
+    "reopen": 19.304,
+    "drift": 0.001,
+    "drift_pct": 0.0052,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-09-30 20:42:15",
+    "to": "2022-10-02 22:42:50",
+    "prev_close": 19.103,
+    "reopen": 19.104,
+    "drift": 0.001,
+    "drift_pct": 0.0052,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-07-18 20:31:59",
+    "to": "2025-07-20 22:11:25",
+    "prev_close": 38.117,
+    "reopen": 38.119,
+    "drift": 0.002,
+    "drift_pct": 0.0052,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-09-16 20:09:52",
+    "to": "2022-09-18 22:40:06",
+    "prev_close": 19.546,
+    "reopen": 19.547,
+    "drift": 0.001,
+    "drift_pct": 0.0051,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-07-01 19:47:20",
+    "to": "2022-07-03 22:06:20",
+    "prev_close": 19.881,
+    "reopen": 19.88,
+    "drift": -0.001,
+    "drift_pct": -0.005,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-02-06 21:52:42",
+    "to": "2026-02-08 23:05:59",
+    "prev_close": 79.618,
+    "reopen": 79.614,
+    "drift": -0.004,
+    "drift_pct": -0.005,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-07-29 20:50:04",
+    "to": "2022-07-31 22:46:20",
+    "prev_close": 20.223,
+    "reopen": 20.224,
+    "drift": 0.001,
+    "drift_pct": 0.0049,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-02-24 21:23:28",
+    "to": "2023-02-27 00:08:58",
+    "prev_close": 20.736,
+    "reopen": 20.737,
+    "drift": 0.001,
+    "drift_pct": 0.0048,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-06-24 19:22:14",
+    "to": "2022-06-26 22:04:35",
+    "prev_close": 21.22,
+    "reopen": 21.219,
+    "drift": -0.001,
+    "drift_pct": -0.0047,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-05-20 20:52:21",
+    "to": "2022-05-22 22:26:35",
+    "prev_close": 21.785,
+    "reopen": 21.786,
+    "drift": 0.001,
+    "drift_pct": 0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-06-03 19:33:25",
+    "to": "2022-06-05 22:16:23",
+    "prev_close": 21.912,
+    "reopen": 21.911,
+    "drift": -0.001,
+    "drift_pct": -0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-06-10 19:31:07",
+    "to": "2022-06-12 22:00:02",
+    "prev_close": 21.934,
+    "reopen": 21.935,
+    "drift": 0.001,
+    "drift_pct": 0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-06-17 20:33:21",
+    "to": "2022-06-19 22:45:47",
+    "prev_close": 21.628,
+    "reopen": 21.629,
+    "drift": 0.001,
+    "drift_pct": 0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-11-11 20:42:22",
+    "to": "2022-11-13 23:00:08",
+    "prev_close": 21.632,
+    "reopen": 21.631,
+    "drift": -0.001,
+    "drift_pct": -0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-02-10 21:24:12",
+    "to": "2023-02-12 23:47:59",
+    "prev_close": 21.934,
+    "reopen": 21.935,
+    "drift": 0.001,
+    "drift_pct": 0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-02-17 20:38:28",
+    "to": "2023-02-20 00:01:36",
+    "prev_close": 21.587,
+    "reopen": 21.588,
+    "drift": 0.001,
+    "drift_pct": 0.0046,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-12-10 21:32:44",
+    "to": "2021-12-13 00:11:33",
+    "prev_close": 22.228,
+    "reopen": 22.229,
+    "drift": 0.001,
+    "drift_pct": 0.0045,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-12-17 20:51:03",
+    "to": "2021-12-19 23:06:39",
+    "prev_close": 22.397,
+    "reopen": 22.398,
+    "drift": 0.001,
+    "drift_pct": 0.0045,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-05-06 19:56:45",
+    "to": "2022-05-08 22:02:15",
+    "prev_close": 22.344,
+    "reopen": 22.345,
+    "drift": 0.001,
+    "drift_pct": 0.0045,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-05-27 20:02:20",
+    "to": "2022-05-29 23:33:59",
+    "prev_close": 22.031,
+    "reopen": 22.03,
+    "drift": -0.001,
+    "drift_pct": -0.0045,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-11-10 21:08:17",
+    "to": "2023-11-12 23:49:01",
+    "prev_close": 22.301,
+    "reopen": 22.3,
+    "drift": -0.001,
+    "drift_pct": -0.0045,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-09-04 20:32:23",
+    "to": "2026-09-06 22:07:01",
+    "prev_close": 66.018,
+    "reopen": 66.015,
+    "drift": -0.003,
+    "drift_pct": -0.0045,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-01-14 21:44:01",
+    "to": "2022-01-16 23:51:07",
+    "prev_close": 22.934,
+    "reopen": 22.933,
+    "drift": -0.001,
+    "drift_pct": -0.0044,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-02-04 20:50:11",
+    "to": "2022-02-06 23:07:31",
+    "prev_close": 22.557,
+    "reopen": 22.556,
+    "drift": -0.001,
+    "drift_pct": -0.0044,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-04-29 20:18:14",
+    "to": "2022-05-01 22:12:03",
+    "prev_close": 22.813,
+    "reopen": 22.814,
+    "drift": 0.001,
+    "drift_pct": 0.0044,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-09-08 19:30:22",
+    "to": "2023-09-10 22:37:43",
+    "prev_close": 22.928,
+    "reopen": 22.927,
+    "drift": -0.001,
+    "drift_pct": -0.0044,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-01-26 20:40:34",
+    "to": "2024-01-28 23:06:25",
+    "prev_close": 22.939,
+    "reopen": 22.938,
+    "drift": -0.001,
+    "drift_pct": -0.0044,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-02-23 20:17:00",
+    "to": "2024-02-25 23:02:00",
+    "prev_close": 22.867,
+    "reopen": 22.868,
+    "drift": 0.001,
+    "drift_pct": 0.0044,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-08-20 20:24:39",
+    "to": "2021-08-22 23:03:53",
+    "prev_close": 23.008,
+    "reopen": 23.007,
+    "drift": -0.001,
+    "drift_pct": -0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-11-26 18:14:09",
+    "to": "2021-11-28 23:03:00",
+    "prev_close": 23.221,
+    "reopen": 23.22,
+    "drift": -0.001,
+    "drift_pct": -0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-12-31 18:28:57",
+    "to": "2022-01-02 23:01:13",
+    "prev_close": 23.318,
+    "reopen": 23.319,
+    "drift": 0.001,
+    "drift_pct": 0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-12-09 20:31:30",
+    "to": "2022-12-11 23:01:05",
+    "prev_close": 23.435,
+    "reopen": 23.434,
+    "drift": -0.001,
+    "drift_pct": -0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-09-15 19:12:18",
+    "to": "2023-09-17 22:08:09",
+    "prev_close": 23.049,
+    "reopen": 23.048,
+    "drift": -0.001,
+    "drift_pct": -0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-10-20 20:10:01",
+    "to": "2023-10-22 22:25:56",
+    "prev_close": 23.18,
+    "reopen": 23.181,
+    "drift": 0.001,
+    "drift_pct": 0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-12-08 20:47:03",
+    "to": "2023-12-10 23:02:23",
+    "prev_close": 22.995,
+    "reopen": 22.996,
+    "drift": 0.001,
+    "drift_pct": 0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-01-12 20:32:35",
+    "to": "2024-01-14 23:10:08",
+    "prev_close": 23.164,
+    "reopen": 23.165,
+    "drift": 0.001,
+    "drift_pct": 0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-09-26 20:41:34",
+    "to": "2025-09-28 22:04:43",
+    "prev_close": 46.225,
+    "reopen": 46.227,
+    "drift": 0.002,
+    "drift_pct": 0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-12-04 21:51:43",
+    "to": "2026-12-06 23:07:02",
+    "prev_close": 46.45,
+    "reopen": 46.448,
+    "drift": -0.002,
+    "drift_pct": -0.0043,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-08-27 19:14:10",
+    "to": "2021-08-29 22:04:33",
+    "prev_close": 24.042,
+    "reopen": 24.041,
+    "drift": -0.001,
+    "drift_pct": -0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-10-29 20:49:32",
+    "to": "2021-10-31 23:51:07",
+    "prev_close": 23.767,
+    "reopen": 23.766,
+    "drift": -0.001,
+    "drift_pct": -0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-02-11 21:06:30",
+    "to": "2022-02-13 23:01:49",
+    "prev_close": 23.573,
+    "reopen": 23.572,
+    "drift": -0.001,
+    "drift_pct": -0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-01-06 20:49:22",
+    "to": "2023-01-08 23:18:17",
+    "prev_close": 23.931,
+    "reopen": 23.93,
+    "drift": -0.001,
+    "drift_pct": -0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-05-12 19:36:03",
+    "to": "2023-05-15 00:00:13",
+    "prev_close": 23.992,
+    "reopen": 23.993,
+    "drift": 0.001,
+    "drift_pct": 0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-08-04 19:56:50",
+    "to": "2023-08-06 22:42:29",
+    "prev_close": 23.614,
+    "reopen": 23.613,
+    "drift": -0.001,
+    "drift_pct": -0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-11-17 21:43:16",
+    "to": "2023-11-20 00:01:05",
+    "prev_close": 23.577,
+    "reopen": 23.576,
+    "drift": -0.001,
+    "drift_pct": -0.0042,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-11-05 19:55:17",
+    "to": "2021-11-07 23:39:47",
+    "prev_close": 24.159,
+    "reopen": 24.16,
+    "drift": 0.001,
+    "drift_pct": 0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-11-19 21:51:17",
+    "to": "2021-11-21 23:27:11",
+    "prev_close": 24.614,
+    "reopen": 24.613,
+    "drift": -0.001,
+    "drift_pct": -0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-01-21 21:40:12",
+    "to": "2022-01-23 23:29:46",
+    "prev_close": 24.275,
+    "reopen": 24.274,
+    "drift": -0.001,
+    "drift_pct": -0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-04-22 20:11:49",
+    "to": "2022-04-24 22:21:27",
+    "prev_close": 24.157,
+    "reopen": 24.156,
+    "drift": -0.001,
+    "drift_pct": -0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-06-16 20:04:26",
+    "to": "2023-06-19 00:27:59",
+    "prev_close": 24.111,
+    "reopen": 24.11,
+    "drift": -0.001,
+    "drift_pct": -0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-08-25 20:00:00",
+    "to": "2023-08-27 23:57:55",
+    "prev_close": 24.25,
+    "reopen": 24.249,
+    "drift": -0.001,
+    "drift_pct": -0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-04-10 20:36:31",
+    "to": "2026-04-12 22:02:25",
+    "prev_close": 73.729,
+    "reopen": 73.732,
+    "drift": 0.003,
+    "drift_pct": 0.0041,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-07-23 20:55:02",
+    "to": "2021-07-26 00:18:10",
+    "prev_close": 25.192,
+    "reopen": 25.191,
+    "drift": -0.001,
+    "drift_pct": -0.004,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-03-18 19:53:31",
+    "to": "2022-03-20 22:05:27",
+    "prev_close": 25.055,
+    "reopen": 25.054,
+    "drift": -0.001,
+    "drift_pct": -0.004,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-04-21 20:36:55",
+    "to": "2023-04-24 00:25:32",
+    "prev_close": 25.074,
+    "reopen": 25.075,
+    "drift": 0.001,
+    "drift_pct": 0.004,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-04-28 19:55:25",
+    "to": "2023-04-30 22:46:27",
+    "prev_close": 25.009,
+    "reopen": 25.01,
+    "drift": 0.001,
+    "drift_pct": 0.004,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-03-15 20:44:11",
+    "to": "2024-03-17 23:12:22",
+    "prev_close": 25.109,
+    "reopen": 25.11,
+    "drift": 0.001,
+    "drift_pct": 0.004,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-03-05 21:44:56",
+    "to": "2021-03-07 23:09:54",
+    "prev_close": 25.471,
+    "reopen": 25.47,
+    "drift": -0.001,
+    "drift_pct": -0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-04-30 19:51:02",
+    "to": "2021-05-02 22:17:12",
+    "prev_close": 25.85,
+    "reopen": 25.851,
+    "drift": 0.001,
+    "drift_pct": 0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-07-16 20:40:15",
+    "to": "2021-07-18 23:00:08",
+    "prev_close": 25.634,
+    "reopen": 25.633,
+    "drift": -0.001,
+    "drift_pct": -0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-07-30 19:56:43",
+    "to": "2021-08-01 22:14:08",
+    "prev_close": 25.488,
+    "reopen": 25.489,
+    "drift": 0.001,
+    "drift_pct": 0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2022-03-25 20:50:48",
+    "to": "2022-03-27 22:25:01",
+    "prev_close": 25.554,
+    "reopen": 25.553,
+    "drift": -0.001,
+    "drift_pct": -0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-05-05 19:33:26",
+    "to": "2023-05-07 22:46:18",
+    "prev_close": 25.606,
+    "reopen": 25.605,
+    "drift": -0.001,
+    "drift_pct": -0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2023-12-01 21:10:43",
+    "to": "2023-12-03 23:12:51",
+    "prev_close": 25.452,
+    "reopen": 25.453,
+    "drift": 0.001,
+    "drift_pct": 0.0039,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-06-25 19:54:32",
+    "to": "2021-06-27 23:23:10",
+    "prev_close": 26.119,
+    "reopen": 26.118,
+    "drift": -0.001,
+    "drift_pct": -0.0038,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-07-09 19:50:00",
+    "to": "2021-07-11 22:44:01",
+    "prev_close": 26.094,
+    "reopen": 26.093,
+    "drift": -0.001,
+    "drift_pct": -0.0038,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-05-03 20:13:05",
+    "to": "2024-05-05 22:02:26",
+    "prev_close": 26.58,
+    "reopen": 26.579,
+    "drift": -0.001,
+    "drift_pct": -0.0038,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-04-17 20:54:15",
+    "to": "2026-04-19 22:05:24",
+    "prev_close": 79.366,
+    "reopen": 79.363,
+    "drift": -0.003,
+    "drift_pct": -0.0038,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-02-05 20:56:38",
+    "to": "2021-02-07 23:02:00",
+    "prev_close": 27.049,
+    "reopen": 27.048,
+    "drift": -0.001,
+    "drift_pct": -0.0037,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-02-12 21:18:06",
+    "to": "2021-02-14 23:19:11",
+    "prev_close": 27.531,
+    "reopen": 27.53,
+    "drift": -0.001,
+    "drift_pct": -0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-02-19 21:14:05",
+    "to": "2021-02-21 23:05:45",
+    "prev_close": 27.529,
+    "reopen": 27.53,
+    "drift": 0.001,
+    "drift_pct": 0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-05-07 19:46:03",
+    "to": "2021-05-09 22:00:47",
+    "prev_close": 27.487,
+    "reopen": 27.486,
+    "drift": -0.001,
+    "drift_pct": -0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-05-14 20:06:27",
+    "to": "2021-05-16 22:50:04",
+    "prev_close": 27.444,
+    "reopen": 27.443,
+    "drift": -0.001,
+    "drift_pct": -0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2021-06-04 18:12:02",
+    "to": "2021-06-06 22:00:24",
+    "prev_close": 27.772,
+    "reopen": 27.773,
+    "drift": 0.001,
+    "drift_pct": 0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-04-12 20:18:39",
+    "to": "2024-04-14 22:01:00",
+    "prev_close": 28.121,
+    "reopen": 28.122,
+    "drift": 0.001,
+    "drift_pct": 0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-08-09 20:21:30",
+    "to": "2024-08-11 22:24:32",
+    "prev_close": 27.437,
+    "reopen": 27.436,
+    "drift": -0.001,
+    "drift_pct": -0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-09-06 20:13:13",
+    "to": "2024-09-08 22:32:29",
+    "prev_close": 28.004,
+    "reopen": 28.005,
+    "drift": 0.001,
+    "drift_pct": 0.0036,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-08-02 20:32:51",
+    "to": "2024-08-04 22:03:34",
+    "prev_close": 28.547,
+    "reopen": 28.548,
+    "drift": 0.001,
+    "drift_pct": 0.0035,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-08-30 20:14:17",
+    "to": "2024-09-01 22:42:11",
+    "prev_close": 28.85,
+    "reopen": 28.849,
+    "drift": -0.001,
+    "drift_pct": -0.0035,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-06-07 20:35:29",
+    "to": "2024-06-09 22:03:38",
+    "prev_close": 29.134,
+    "reopen": 29.135,
+    "drift": 0.001,
+    "drift_pct": 0.0034,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-08-16 20:32:26",
+    "to": "2024-08-18 22:04:42",
+    "prev_close": 29.031,
+    "reopen": 29.032,
+    "drift": 0.001,
+    "drift_pct": 0.0034,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-12-20 21:35:00",
+    "to": "2024-12-22 23:18:17",
+    "prev_close": 29.588,
+    "reopen": 29.587,
+    "drift": -0.001,
+    "drift_pct": -0.0034,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-12-27 21:54:20",
+    "to": "2024-12-29 23:55:23",
+    "prev_close": 29.435,
+    "reopen": 29.436,
+    "drift": 0.001,
+    "drift_pct": 0.0034,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-01-03 20:55:31",
+    "to": "2025-01-05 23:13:54",
+    "prev_close": 29.652,
+    "reopen": 29.653,
+    "drift": 0.001,
+    "drift_pct": 0.0034,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-04-04 20:47:56",
+    "to": "2025-04-06 22:05:15",
+    "prev_close": 28.995,
+    "reopen": 28.996,
+    "drift": 0.001,
+    "drift_pct": 0.0034,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-05-31 20:28:24",
+    "to": "2024-06-02 22:10:05",
+    "prev_close": 30.421,
+    "reopen": 30.422,
+    "drift": 0.001,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-09-13 20:04:35",
+    "to": "2024-09-15 22:01:19",
+    "prev_close": 30.725,
+    "reopen": 30.726,
+    "drift": 0.001,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-11-15 21:33:38",
+    "to": "2024-11-17 23:14:44",
+    "prev_close": 30.35,
+    "reopen": 30.351,
+    "drift": 0.001,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-11-29 19:02:37",
+    "to": "2024-12-01 23:01:27",
+    "prev_close": 30.54,
+    "reopen": 30.541,
+    "drift": 0.001,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-01-16 21:43:33",
+    "to": "2026-01-18 23:02:16",
+    "prev_close": 91.203,
+    "reopen": 91.206,
+    "drift": 0.003,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-10-02 20:53:01",
+    "to": "2026-10-04 22:08:27",
+    "prev_close": 60.713,
+    "reopen": 60.715,
+    "drift": 0.002,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-10-09 20:40:14",
+    "to": "2026-10-11 22:10:51",
+    "prev_close": 60.938,
+    "reopen": 60.94,
+    "drift": 0.002,
+    "drift_pct": 0.0033,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-05-17 20:36:40",
+    "to": "2024-05-19 22:02:33",
+    "prev_close": 31.618,
+    "reopen": 31.617,
+    "drift": -0.001,
+    "drift_pct": -0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-07-05 20:32:24",
+    "to": "2024-07-07 22:41:35",
+    "prev_close": 31.108,
+    "reopen": 31.109,
+    "drift": 0.001,
+    "drift_pct": 0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-09-20 20:55:26",
+    "to": "2024-09-22 23:09:00",
+    "prev_close": 31.053,
+    "reopen": 31.054,
+    "drift": 0.001,
+    "drift_pct": 0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-09-27 20:11:18",
+    "to": "2024-09-29 22:02:47",
+    "prev_close": 31.698,
+    "reopen": 31.697,
+    "drift": -0.001,
+    "drift_pct": -0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-02-07 21:40:44",
+    "to": "2025-02-09 23:15:01",
+    "prev_close": 31.732,
+    "reopen": 31.731,
+    "drift": -0.001,
+    "drift_pct": -0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-02-28 21:21:36",
+    "to": "2025-03-02 23:04:51",
+    "prev_close": 31.228,
+    "reopen": 31.229,
+    "drift": 0.001,
+    "drift_pct": 0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-07-03 16:58:38",
+    "to": "2026-07-05 22:08:35",
+    "prev_close": 62.782,
+    "reopen": 62.784,
+    "drift": 0.002,
+    "drift_pct": 0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-08-07 20:36:36",
+    "to": "2026-08-09 22:03:17",
+    "prev_close": 63.394,
+    "reopen": 63.392,
+    "drift": -0.002,
+    "drift_pct": -0.0032,
+    "tf": "t750"
+   },
+   {
+    "from": "2024-11-01 20:22:25",
+    "to": "2024-11-03 23:05:01",
+    "prev_close": 32.296,
+    "reopen": 32.297,
+    "drift": 0.001,
+    "drift_pct": 0.0031,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-03-07 21:41:55",
+    "to": "2025-03-09 22:12:31",
+    "prev_close": 32.533,
+    "reopen": 32.534,
+    "drift": 0.001,
+    "drift_pct": 0.0031,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-04-11 20:31:34",
+    "to": "2025-04-13 22:02:14",
+    "prev_close": 32.202,
+    "reopen": 32.201,
+    "drift": -0.001,
+    "drift_pct": -0.0031,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-09-11 20:44:28",
+    "to": "2026-09-13 22:04:47",
+    "prev_close": 64.09,
+    "reopen": 64.088,
+    "drift": -0.002,
+    "drift_pct": -0.0031,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-04-25 20:37:03",
+    "to": "2025-04-27 22:06:29",
+    "prev_close": 33.06,
+    "reopen": 33.059,
+    "drift": -0.001,
+    "drift_pct": -0.003,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-03-20 20:53:18",
+    "to": "2026-03-22 22:06:21",
+    "prev_close": 67.695,
+    "reopen": 67.697,
+    "drift": 0.002,
+    "drift_pct": 0.003,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-06-05 20:41:18",
+    "to": "2026-06-07 22:02:15",
+    "prev_close": 67.735,
+    "reopen": 67.733,
+    "drift": -0.002,
+    "drift_pct": -0.003,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-08-28 20:50:32",
+    "to": "2026-08-30 22:05:55",
+    "prev_close": 66.043,
+    "reopen": 66.041,
+    "drift": -0.002,
+    "drift_pct": -0.003,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-06-13 20:04:55",
+    "to": "2025-06-15 22:00:31",
+    "prev_close": 36.306,
+    "reopen": 36.307,
+    "drift": 0.001,
+    "drift_pct": 0.0028,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-06-27 20:29:06",
+    "to": "2025-06-29 22:05:49",
+    "prev_close": 36.023,
+    "reopen": 36.022,
+    "drift": -0.001,
+    "drift_pct": -0.0028,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-07-04 16:03:59",
+    "to": "2025-07-06 22:01:05",
+    "prev_close": 36.98,
+    "reopen": 36.979,
+    "drift": -0.001,
+    "drift_pct": -0.0027,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-08-01 20:36:29",
+    "to": "2025-08-03 22:16:19",
+    "prev_close": 37.0,
+    "reopen": 36.999,
+    "drift": -0.001,
+    "drift_pct": -0.0027,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-04-24 20:52:15",
+    "to": "2026-04-26 22:07:09",
+    "prev_close": 75.304,
+    "reopen": 75.306,
+    "drift": 0.002,
+    "drift_pct": 0.0027,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-07-11 20:45:14",
+    "to": "2025-07-13 22:01:49",
+    "prev_close": 38.519,
+    "reopen": 38.52,
+    "drift": 0.001,
+    "drift_pct": 0.0026,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-08-15 19:56:12",
+    "to": "2025-08-17 22:00:14",
+    "prev_close": 38.005,
+    "reopen": 38.006,
+    "drift": 0.001,
+    "drift_pct": 0.0026,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-08-22 19:59:26",
+    "to": "2025-08-24 22:02:01",
+    "prev_close": 38.882,
+    "reopen": 38.881,
+    "drift": -0.001,
+    "drift_pct": -0.0026,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-05-15 20:49:16",
+    "to": "2026-05-17 22:05:32",
+    "prev_close": 76.047,
+    "reopen": 76.045,
+    "drift": -0.002,
+    "drift_pct": -0.0026,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-09-05 20:44:22",
+    "to": "2025-09-07 22:04:27",
+    "prev_close": 40.919,
+    "reopen": 40.918,
+    "drift": -0.001,
+    "drift_pct": -0.0024,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-09-19 20:54:20",
+    "to": "2025-09-21 22:16:05",
+    "prev_close": 43.12,
+    "reopen": 43.121,
+    "drift": 0.001,
+    "drift_pct": 0.0023,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-12-11 21:36:36",
+    "to": "2026-12-13 23:03:47",
+    "prev_close": 43.788,
+    "reopen": 43.789,
+    "drift": 0.001,
+    "drift_pct": 0.0023,
+    "tf": "t750"
+   },
+   {
+    "from": "2025-10-03 20:24:40",
+    "to": "2025-10-05 22:02:41",
+    "prev_close": 48.049,
+    "reopen": 48.048,
+    "drift": -0.001,
+    "drift_pct": -0.0021,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-11-13 21:54:35",
+    "to": "2026-11-15 23:06:09",
+    "prev_close": 48.894,
+    "reopen": 48.895,
+    "drift": 0.001,
+    "drift_pct": 0.002,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-07-24 20:53:34",
+    "to": "2026-07-26 22:08:56",
+    "prev_close": 59.519,
+    "reopen": 59.518,
+    "drift": -0.001,
+    "drift_pct": -0.0017,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-06-19 16:58:57",
+    "to": "2026-06-21 22:11:57",
+    "prev_close": 64.364,
+    "reopen": 64.363,
+    "drift": -0.001,
+    "drift_pct": -0.0016,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-08-14 20:39:07",
+    "to": "2026-08-16 22:06:06",
+    "prev_close": 64.723,
+    "reopen": 64.724,
+    "drift": 0.001,
+    "drift_pct": 0.0015,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-02-13 21:50:19",
+    "to": "2026-02-15 23:04:08",
+    "prev_close": 75.552,
+    "reopen": 75.553,
+    "drift": 0.001,
+    "drift_pct": 0.0013,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-05-08 20:36:14",
+    "to": "2026-05-10 22:03:00",
+    "prev_close": 79.327,
+    "reopen": 79.328,
+    "drift": 0.001,
+    "drift_pct": 0.0013,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-05-22 20:49:00",
+    "to": "2026-05-24 22:06:53",
+    "prev_close": 77.088,
+    "reopen": 77.087,
+    "drift": -0.001,
+    "drift_pct": -0.0013,
+    "tf": "t750"
+   },
+   {
+    "from": "2026-02-20 21:49:59",
+    "to": "2026-02-22 23:04:51",
+    "prev_close": 85.414,
+    "reopen": 85.415,
+    "drift": 0.001,
+    "drift_pct": 0.0012,
     "tf": "t750"
    }
   ]
@@ -12677,7 +18011,7 @@
   "h1": 860,
   "h4": 1078,
   "t100": 0,
-  "t750": 0
+  "t750": 200
  },
  "cross_validation": [
   "daily H/L t100 vs d1, printed-day: 7 days, H match 0 (0.0%), L match 0 (0.0%)",
@@ -13432,64 +18766,147 @@
   "t750": {
    "years": [
     {
+     "year": 2021,
+     "bars": 14066,
+     "active_days": 308,
+     "bars_per_day": 45.7,
+     "implied_ticks_per_day": 34252.0,
+     "median_min_per_bar": 18.87,
+     "avg_range_usd": 0.08936,
+     "median_range_usd": 0.078,
+     "avg_range_pct": 0.35,
+     "median_range_pct": 0.31,
+     "cost_base_pct_of_avg_range": 22.38,
+     "cost_stress_pct_of_avg_range": 55.95
+    },
+    {
+     "year": 2022,
+     "bars": 13549,
+     "active_days": 309,
+     "bars_per_day": 43.8,
+     "implied_ticks_per_day": 32886.0,
+     "median_min_per_bar": 20.92,
+     "avg_range_usd": 0.08458,
+     "median_range_usd": 0.077,
+     "avg_range_pct": 0.39,
+     "median_range_pct": 0.35,
+     "cost_base_pct_of_avg_range": 23.65,
+     "cost_stress_pct_of_avg_range": 59.12
+    },
+    {
+     "year": 2023,
+     "bars": 12904,
+     "active_days": 296,
+     "bars_per_day": 43.6,
+     "implied_ticks_per_day": 32696.0,
+     "median_min_per_bar": 18.82,
+     "avg_range_usd": 0.0782,
+     "median_range_usd": 0.07,
+     "avg_range_pct": 0.34,
+     "median_range_pct": 0.3,
+     "cost_base_pct_of_avg_range": 25.58,
+     "cost_stress_pct_of_avg_range": 63.94
+    },
+    {
+     "year": 2024,
+     "bars": 18249,
+     "active_days": 312,
+     "bars_per_day": 58.5,
+     "implied_ticks_per_day": 43868.0,
+     "median_min_per_bar": 14.07,
+     "avg_range_usd": 0.09373,
+     "median_range_usd": 0.084,
+     "avg_range_pct": 0.32,
+     "median_range_pct": 0.29,
+     "cost_base_pct_of_avg_range": 21.34,
+     "cost_stress_pct_of_avg_range": 53.35
+    },
+    {
+     "year": 2025,
+     "bars": 27830,
+     "active_days": 311,
+     "bars_per_day": 89.5,
+     "implied_ticks_per_day": 67114.0,
+     "median_min_per_bar": 9.33,
+     "avg_range_usd": 0.1253,
+     "median_range_usd": 0.103,
+     "avg_range_pct": 0.28,
+     "median_range_pct": 0.25,
+     "cost_base_pct_of_avg_range": 15.96,
+     "cost_stress_pct_of_avg_range": 39.9
+    },
+    {
      "year": 2026,
-     "bars": 1477,
-     "active_days": 8,
-     "bars_per_day": 184.6,
-     "implied_ticks_per_day": 138469.0,
-     "median_min_per_bar": 5.22,
-     "avg_range_usd": 0.16081,
-     "median_range_usd": 0.142,
-     "avg_range_pct": 0.37,
-     "median_range_pct": 0.33,
-     "cost_base_pct_of_avg_range": 12.44,
-     "cost_stress_pct_of_avg_range": 31.09
+     "bars": 55176,
+     "active_days": 299,
+     "bars_per_day": 184.5,
+     "implied_ticks_per_day": 138401.0,
+     "median_min_per_bar": 5.27,
+     "avg_range_usd": 0.25282,
+     "median_range_usd": 0.193,
+     "avg_range_pct": 0.35,
+     "median_range_pct": 0.29,
+     "cost_base_pct_of_avg_range": 7.91,
+     "cost_stress_pct_of_avg_range": 19.78
     }
    ],
    "hourly": {
     "profile": [
-     59,
-     110,
-     101,
-     71,
-     41,
-     80,
-     86,
-     54,
-     60,
-     53,
-     52,
-     50,
-     57,
-     101,
-     98,
-     95,
-     77,
-     58,
-     48,
-     40,
-     37,
-     16,
-     0,
-     33
+     4337,
+     8220,
+     6119,
+     4713,
+     3127,
+     5374,
+     6677,
+     5892,
+     6039,
+     5239,
+     4836,
+     5313,
+     7985,
+     12311,
+     12267,
+     10138,
+     7695,
+     6500,
+     5841,
+     5156,
+     3245,
+     779,
+     1394,
+     2577
     ],
-    "dead_hours": [
-     22
-    ],
+    "dead_hours": [],
     "top_hours": [
-     1,
-     2,
      13,
      14,
      15,
-     6
+     1,
+     12,
+     16
     ],
     "first_bar_hour_histogram": {
-     "0": 7,
-     "23": 1
+     "0": 1394,
+     "1": 141,
+     "2": 3,
+     "22": 175,
+     "23": 122
     }
    },
-   "febmar": null
+   "febmar": {
+    "bars": 11471,
+    "peak_high": 96.404,
+    "peak_high_ts": "2026-03-01 23:39:53",
+    "max_close": 96.204,
+    "max_close_ts": "2026-03-01 23:39:53",
+    "max_range_bar": 3.321,
+    "max_range_ts": "2026-02-05 02:42:55",
+    "max_delta_close_pct": 4.06,
+    "max_delta_close_ts": "2026-03-23 11:04:49",
+    "march_trough_close": 61.157,
+    "drawdown_from_max_close_pct": 36.43
+   }
   }
  },
  "timezone": "UTC: session-open days (first bar after a >6h gap) start at 21:00-23:59 in 100% of cases; the 21/22 split flips with US DST (EDT/EST), matching the 21:00/22:00 UTC session boundary",

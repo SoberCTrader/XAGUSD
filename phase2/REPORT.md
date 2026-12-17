@@ -1,6 +1,6 @@
 # XAGUSD PHASE II - DATA RECEIPT & DIGEST
 
-Run: phase2_digest.py (python 3.12.14) at 2026-12-04 07:26:48 UTC. Input dir: `/workspace/XAGUSD`. Files found: 5.
+Run: phase2_digest.py (python 3.12.14) at 2026-12-17 10:12:45 UTC. Input dir: `/workspace/XAGUSD`. Files found: 6.
 
 ## MANIFEST
 
@@ -10,13 +10,14 @@ Run: phase2_digest.py (python 3.12.14) at 2026-12-04 07:26:48 UTC. Input dir: `/
 | CCMonthCapture XAGUSD h1 20190424-20261130.csv | 2340528 | 90503c9e494e5afe42d1a9b2a573bce7 | 44492 | 2019-04-24 16:00:00 | 2026-11-30 06:00:00 | h1 | 2019-2026 | 2019-04-24 16:00:00 .. 2026-11-30 06:00:00 | XAGUSD |
 | CCMonthCapture XAGUSD h4 20200609-20261203.csv | 534810 | b2d4fc51f2fed0cce26814800f0b2486 | 10042 | 2020-06-09 09:00:00 | 2026-12-03 22:00:00 | h4 | 2020-2026 | 2020-06-09 09:00:00 .. 2026-12-03 22:00:00 | XAGUSD |
 | CCMonthCapture XAGUSD t100 20261125-20261203.csv | 571445 | f6a8edb66eb59be8a7bbeab638f6de20 | 11083 | 2026-11-25 00:00:08 | 2026-12-03 23:59:37 | t100 | 2026 | 2026-11-25 00:00:08 .. 2026-12-03 23:59:37 | XAGUSD |
+| CCMonthCapture XAGUSD t750 20210101-20261216.csv | 7315756 | 1354054dd89f9f6193c05158b61b8f26 | 141774 | 2021-01-03 23:02:27 | 2026-12-16 23:58:13 | t750 | 2021-2026 | 2021-01-03 23:02:27 .. 2026-12-16 23:58:13 | XAGUSD |
 | CCMonthCapture XAGUSD t750 20261125-20261203.csv | 76185 | 97536a7f8ae5e80ceecb86b6c664afe5 | 1477 | 2026-11-25 00:05:12 | 2026-12-03 23:45:01 | t750 | 2026 | 2026-11-25 00:05:12 .. 2026-12-03 23:45:01 | XAGUSD |
 
 - **d1**: 7 rows (1 file), 2026-11-25 22:00:00 .. 2026-12-03 22:00:00; overlap 0/0 identical, 0 conflicts.
 - **h1**: 44492 rows (1 file), 2019-04-24 16:00:00 .. 2026-11-30 06:00:00; overlap 0/0 identical, 0 conflicts.
 - **h4**: 10042 rows (1 file), 2020-06-09 09:00:00 .. 2026-12-03 22:00:00; overlap 0/0 identical, 0 conflicts.
 - **t100**: 11083 rows (1 file), 2026-11-25 00:00:08 .. 2026-12-03 23:59:37; overlap 0/0 identical, 0 conflicts.
-- **t750**: 1477 rows (1 file), 2026-11-25 00:05:12 .. 2026-12-03 23:45:01; overlap 0/0 identical, 0 conflicts.
+- **t750**: 141774 rows (2 files), 2021-01-03 23:02:27 .. 2026-12-16 23:58:13; overlap 1477/1477 identical, 0 conflicts.
 
 ## FORMAT
 
@@ -24,6 +25,7 @@ Run: phase2_digest.py (python 3.12.14) at 2026-12-04 07:26:48 UTC. Input dir: `/
 - CCMonthCapture XAGUSD h1 20190424-20261130.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAGUSD h4 20200609-20261203.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAGUSD t100 20261125-20261203.csv: 7 fields date,time,O,H,L,C,V confirmed
+- CCMonthCapture XAGUSD t750 20210101-20261216.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAGUSD t750 20261125-20261203.csv: 7 fields date,time,O,H,L,C,V confirmed
 
 ## INTEGRITY
@@ -41,15 +43,15 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 - h1 (thr 6.0h): weekend 392, holiday 6, UNEXPLAINED 1.
 - h4 (thr 10.0h): weekend 338, holiday 4, UNEXPLAINED 0.
 - t100 (thr 6.0h): weekend 1, holiday 0, UNEXPLAINED 0.
-- t750 (thr 6.0h): weekend 1, holiday 0, UNEXPLAINED 0.
+- t750 (thr 6.0h): weekend 309, holiday 15, UNEXPLAINED 0.
   - UNEXPLAINED 2020-12-31 18:00:00 -> 2021-02-01 00:00:00 (750.0h)
-- holiday gaps by name: Christmas x5; New Year's Day x5
+- holiday gaps by name: Christmas x8; New Year's Day x7; MLK Day x3; Independence Day x2; Thanksgiving x2; Labor Day x1; Memorial Day x1; Juneteenth x1
 - hole map **d1**: 1 zero-bar days: 2026-11-27
 - hole map **h1**: 30 zero-bar days: 2021-01-03..2021-01-08, 2021-01-10..2021-01-15 ... (full map in receipt.json)
 - hole map **h4**: 4 zero-bar days: 2022-12-25, 2023-01-01 ... (full map in receipt.json)
 - hole map **t100**: 0 zero-bar days: 
-- hole map **t750**: 0 zero-bar days: 
-- weekend seams: 714 total across timeframes, mean |drift| 0.31%, worst 5:
+- hole map **t750**: 19 zero-bar days: 2021-07-25, 2021-12-12 ... (full map in receipt.json)
+- weekend seams: 1015 total across timeframes, mean |drift| 0.22%, worst 5:
   - [h4] 2021-01-29 18:00:00 -> 2021-01-31 22:00:00 close 26.99100 reopen 28.36100 drift +1.37000 (5.08%)
   - [h1] 2026-01-30 21:00:00 -> 2026-02-01 23:00:00 close 84.93800 reopen 80.95300 drift -3.98500 (-4.69%)
   - [h4] 2026-01-30 18:00:00 -> 2026-02-01 22:00:00 close 84.93800 reopen 80.95300 drift -3.98500 (-4.69%)
@@ -62,11 +64,11 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 - **h1**: 860 flagged bars (delta_close x709; wick x525; C x6; H x3). Full rows in anomalies.csv.
 - **h4**: 1078 flagged bars (delta_close x818; wick x787; C x2; H x1). Full rows in anomalies.csv.
 - **t100**: 0 flagged bars (). Full rows in anomalies.csv.
-- **t750**: 0 flagged bars (). Full rows in anomalies.csv.
+- **t750**: 200 flagged bars (delta_close x170; wick x96; H x2). Full rows in anomalies.csv.
 
 ## CROSS-VALIDATION
 
-- same-timeframe overlaps: no same-timeframe overlaps (one file per timeframe)
+- same-timeframe overlaps: t750 1477/1477 identical
 - daily H/L t100 vs d1, printed-day: 7 days, H match 0 (0.0%), L match 0 (0.0%)
 - daily H/L t100 vs d1, session-day: 7 days, H match 6 (85.7%), L match 6 (85.7%)
 - daily H/L t100 vs h4, printed-day: 8 days, H match 0, L match 1
